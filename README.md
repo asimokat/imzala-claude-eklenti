@@ -4,7 +4,7 @@
 
 **GÜNLÜK GÜNCELLENİR, HEP TAZE:** yeni kararlar ve Resmî Gazete her gün arşive eklenir.
 
-Bu eklenti imzala.net içtihat ve mevzuat arşivini Claude'a bağlar. Arşivde 11,6 milyon Türk yargı ve düzenleyici kurul kararı, madde madde yürürlükteki mevzuat, kararlar arası çift yönlü atıf ağı, usul süresi ve tarife/faiz/harç hesaplayıcıları, doktrin künyeleri, Resmî Gazete tam metni, TÜRKPATENT bültenleri, kanun maddesi haritası ve TCMB/TÜİK/GİB verisi bulunur. Claude cevabı kendisi yazar; kararın ve kanun maddesinin metnini, künyesini ve resmî kaynak bağlantısını arşivden alır.
+Bu eklenti imzala.net içtihat ve mevzuat arşivini Claude'a bağlar. Arşivde 11,6 milyon Türk yargı ve düzenleyici kurul kararı, madde madde yürürlükteki mevzuat, kararlar arası çift yönlü atıf ağı, usul/icra süresi ve 19 modlu hukuk/vergi/aktüerya/infaz hesaplayıcıları, doktrin künyeleri, Resmî Gazete tam metni, TÜRKPATENT bültenleri, kanun maddesi haritası ile TCMB/TÜİK/GİB verisi ve 22 resmî rakam cetveli bulunur. Claude cevabı kendisi yazar; kararın ve kanun maddesinin metnini, künyesini ve resmî kaynak bağlantısını arşivden alır.
 
 **English:** [tools, connection and sign-in for any MCP client](#english)
 
@@ -12,8 +12,8 @@ Bu eklenti imzala.net içtihat ve mevzuat arşivini Claude'a bağlar. Arşivde 1
 
 | Parça | Ne yapar |
 |---|---|
-| `ictihat` bağlayıcısı | `https://mcp.imzala.net/mcp` adresine bağlanır. 24 alet sunar: 23'ü salt okunurdur, derin araştırma aleti bir rapor işi başlatır. |
-| `ictihat-arastirma` skill'i | Arama yöntemini öğretir: kelime ve anlam araması birlikte, karar ve kanun maddesi okunmadan atıf yok, künye doğrulama, çift yönlü atıf ağı ve deterministik süre/tarife hesabı. |
+| `ictihat` bağlayıcısı | `https://mcp.imzala.net/mcp` adresine bağlanır (girişsiz hesaplama kapısı: `https://mcp.imzala.net/hesaplama`). 24 alet sunar: 23'ü salt okunurdur, derin araştırma aleti bir rapor işi başlatır. |
+| `ictihat-arastirma` skill'i | Arama yöntemini öğretir: kelime ve anlam araması birlikte, karar ve kanun maddesi okunmadan atıf yok, künye doğrulama, çift yönlü atıf ağı ve deterministik süre/hesaplama/infaz motoru. |
 | `dilekce-yazimi` skill'i | Dilekçe biçimini öğretir: gerekçe ile içtihat ayrı paragrafta, birebir alıntı, ek listesi, sohbet bağlantısı ile resmî dilekçe ayrımı. |
 | UDF biçimi tarifi | `dilekce-yazimi` içinde durur. UYAP'ın UDF dosya biçimini anlatır; Claude, kod çalıştırabildiği ortamda dönüştürücüyü bu tarife göre kendisi yazar. |
 
