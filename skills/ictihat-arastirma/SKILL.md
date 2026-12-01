@@ -34,8 +34,6 @@ Aşağıdaki aletler görünmüyorsa kullanıcıdan imzala bağlayıcısını ba
 | `kunye_dogrula` | Esas ve karar numarasıyla "bu karar gerçekten var mı" kontrolü (kotasız). |
 | `alinti_dogrula` | Tırnak içi alıntının karar metninde kelime kelime birebir geçip geçmediği ve karşı oy (`muhalefet şerhi`) tuzağı kontrolü (kotasız). |
 | `metinden_atif_denetle` | Dilekçe, karşı yan layihası veya mütalaa metnindeki tüm karar künyelerini, tırnak içi alıntıları ve kanun maddelerini tek seferde toplu denetler; sorunlu atıflar için mahkeme itiraz taslağı üretir (kotasız). |
-| `alinti_dogrula` | Tırnak içi alıntının karar metninde kelime kelime geçip geçmediğini ve çoğunluk gerekçesi mi yoksa karşı oy mu olduğunu denetleme (kotasız). |
-| `metinden_atif_denetle` | Dilekçe, layiha veya mütalaa metnindeki tüm karar künyelerini, alıntıları ve kanun atıflarını tek seferde toplu denetleme (kotasız). |
 | `mevzuat_ara` | Kanun, KHK, CBK ve yönetmelikleri ad, numara veya konuyla tam başlık ve RG/kabul tarihiyle bulmak için. |
 | `mevzuat_icinde_ara` | Belirli bir kanun veya yönetmeliğin maddeleri içinde kavram taraması yapmak için. |
 | `mevzuat_getir` | Belirli madde(ler)in birebir metni (`"344"`, `"Ek 1"`, `"Geçici 2"`, `"343,344,345"`), içindekiler ya da sayfalı metin. |
