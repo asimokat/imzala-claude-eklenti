@@ -12,7 +12,7 @@ Bu eklenti imzala.net içtihat ve mevzuat arşivini Claude'a bağlar. Arşivde 1
 
 | Parça | Ne yapar |
 |---|---|
-| `ictihat` bağlayıcısı | `https://mcp.imzala.net/mcp` adresine bağlanır (girişsiz hesaplama kapısı: `https://mcp.imzala.net/hesaplama`). 26 alet sunar: 25'i salt okunurdur, derin araştırma aleti bir rapor işi başlatır. |
+| `imzala` bağlayıcısı | `https://mcp.imzala.net/mcp` adresine bağlanır (girişsiz hesaplama kapısı: `https://mcp.imzala.net/hesaplama`). 26 alet sunar: 25'i salt okunurdur, derin araştırma aleti bir rapor işi başlatır. |
 | `ictihat-arastirma` skill'i | Arama yöntemini öğretir: kelime ve anlam araması birlikte, karar ve kanun maddesi okunmadan atıf yok, künye doğrulama, çift yönlü atıf ağı ve deterministik süre/hesaplama/infaz motoru. |
 | `dilekce-yazimi` skill'i | Dilekçe biçimini öğretir: gerekçe ile içtihat ayrı paragrafta, birebir alıntı, ek listesi, sohbet bağlantısı ile resmî dilekçe ayrımı. |
 | UDF biçimi tarifi | `dilekce-yazimi` içinde durur. UYAP'ın UDF dosya biçimini anlatır; Claude, kod çalıştırabildiği ortamda dönüştürücüyü bu tarife göre kendisi yazar. |
@@ -34,7 +34,7 @@ claude plugin marketplace add asimokat/imzala-claude-eklenti
 claude plugin install imzala@imzala
 ```
 
-Ardından bir oturumda `/mcp` yazın, `plugin:imzala:ictihat` sunucusunu seçin ve giriş yapın.
+Ardından bir oturumda `/mcp` yazın, `plugin:imzala:imzala` sunucusunu seçin ve giriş yapın.
 
 ## Ne gönderir, ne saklar
 

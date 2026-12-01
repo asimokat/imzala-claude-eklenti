@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "ictihat": {
+    "imzala": {
       "type": "http",
       "url": "https://mcp.imzala.net/mcp"
     }
