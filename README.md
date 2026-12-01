@@ -12,7 +12,7 @@ Bu eklenti imzala.net içtihat ve mevzuat arşivini Claude'a bağlar. Arşivde 1
 
 | Parça | Ne yapar |
 |---|---|
-| `ictihat` bağlayıcısı | `https://mcp.imzala.net/mcp` adresine bağlanır (girişsiz hesaplama kapısı: `https://mcp.imzala.net/hesaplama`). 24 alet sunar: 23'ü salt okunurdur, derin araştırma aleti bir rapor işi başlatır. |
+| `ictihat` bağlayıcısı | `https://mcp.imzala.net/mcp` adresine bağlanır (girişsiz hesaplama kapısı: `https://mcp.imzala.net/hesaplama`). 26 alet sunar: 25'i salt okunurdur, derin araştırma aleti bir rapor işi başlatır. |
 | `ictihat-arastirma` skill'i | Arama yöntemini öğretir: kelime ve anlam araması birlikte, karar ve kanun maddesi okunmadan atıf yok, künye doğrulama, çift yönlü atıf ağı ve deterministik süre/hesaplama/infaz motoru. |
 | `dilekce-yazimi` skill'i | Dilekçe biçimini öğretir: gerekçe ile içtihat ayrı paragrafta, birebir alıntı, ek listesi, sohbet bağlantısı ile resmî dilekçe ayrımı. |
 | UDF biçimi tarifi | `dilekce-yazimi` içinde durur. UYAP'ın UDF dosya biçimini anlatır; Claude, kod çalıştırabildiği ortamda dönüştürücüyü bu tarife göre kendisi yazar. |
@@ -40,7 +40,7 @@ Ardından bir oturumda `/mcp` yazın, `plugin:imzala:ictihat` sunucusunu seçin 
 
 - Eklenti yalnız `https://mcp.imzala.net/mcp` adresine bağlanır. Kanca ve yerel sunucu içermez.
 - Eklenti program içermez; yalnız Markdown, JSON ve bir resim dosyasından oluşur. UDF dönüştürme için skill'de yalnız biçim tarifi vardır: Claude dönüştürücüyü kod çalıştırabildiği ortamda kendisi yazar (Claude Code ve Cowork'te bilgisayarınızda, sohbette Claude'un kod çalıştırma ortamında), Python'un kendi kütüphaneleriyle ve ağa bağlanmadan.
-- Aletler arşive veri yazmaz. Derin araştırma aleti dışındaki 23 alet salt okunurdur; derin araştırma aleti bir rapor işi başlatır ve aylık kotadan düşer.
+- Aletler arşive veri yazmaz. Derin araştırma aleti dışındaki 25 alet salt okunurdur; derin araştırma aleti bir rapor işi başlatır ve aylık kotadan düşer.
 - Kimlik e-posta doğrulamasıyla (kod) yapılır, şifre yoktur.
 - Arama ve hesaplama aletlerinin sorgu metni sunucuda kaydedilmez. Günlükte yalnız hesap kimliği, alet adı, istemci yazılımının adı, süre, cevap boyutu, hata durumu ve kota sayaçları tutulur (90 gün).
 - Tek istisna derin araştırmadır: sorunun ilk 300 karakteri iş kaydına yazılır ve araştırma Google Gemini ile yürütülür.
@@ -57,7 +57,7 @@ This plugin connects Claude to the imzala.net Turkish case-law and legislation a
 <!-- Bu bölüm asimokat/imzala-eklenti README'sindeki İngilizce bölümle aynıdır; ikisi birlikte güncellenir. -->
 ### Tools
 
-The server exposes 24 tools. Twenty-three are read-only (`readOnlyHint: true`). `arastirma_baslat` is not read-only: each call starts a deep-research job and uses 10 units of the account's monthly quota. It deletes or changes nothing, and no tool writes to the archive. Tool descriptions and parameters are in Turkish.
+The server exposes 26 tools. Twenty-five are read-only (`readOnlyHint: true`). `arastirma_baslat` is not read-only: each call starts a deep-research job and uses 10 units of the account's monthly quota. It deletes or changes nothing, and no tool writes to the archive. Tool descriptions and parameters are in Turkish.
 
 | Tool | What it does | Read-only |
 |---|---|---|
@@ -65,6 +65,8 @@ The server exposes 24 tools. Twenty-three are read-only (`readOnlyHint: true`). 
 | `ictihat_semantik` | Semantic search: takes a plain-language sentence and finds decisions close in meaning even when the words differ (vector index of 28.7 million passages). | yes |
 | `karar_getir` | Returns a decision (or open-access `CC BY` / `CC0` article) by document ID: the operative part (default), the passage around a given term, or the full text in pages, headed by the citation and the official source link. | yes |
 | `kunye_dogrula` | Checks whether a citation exists (zero quota cost). From the docket and/or decision number it returns the real court, date, outcome and source link, flags a court or date that does not match, and lists near matches when the citation is not found. | yes |
+| `alinti_dogrula` | Deterministically verifies whether a quoted sentence appears word-for-word in the target decision (`...` ellipses and `[...]` brackets supported), highlights any added/omitted words, and flags whether the quote sits in the binding majority reasoning/holding or in a non-binding dissenting opinion (`karşı oy` / `muhalefet şerhi`) (zero quota cost). | yes |
+| `metinden_atif_denetle` | Bulk-audits an entire petition, brief, expert report, or legal memo (up to 50,000 chars) in a single call: extracts all case citations, surrounding verbatim quotes, and statute references; checks existence, court/date match, verbatim accuracy, and dissenting-opinion traps; and drafts court-ready objection language for defective citations (zero quota cost). | yes |
 | `mevzuat_ara` | Searches Turkish legislation (statutes, decree-laws, presidential decrees, regulations) by title, law number, or topic, returning full title, enactment and Official Gazette dates, and top matching articles. | yes |
 | `mevzuat_icinde_ara` | Searches inside a specific statute or regulation for terms and lists matching articles with snippets. | yes |
 | `mevzuat_getir` | Retrieves the verbatim text of specific article(s) (including provisional, additional, andbis/repeated articles such as `344`, `Ek 1`, `Geçici 2`, or comma-separated `343,344,345`), table of contents, or paged text of a statute or regulation. | yes |
@@ -88,7 +90,7 @@ The server exposes 24 tools. Twenty-three are read-only (`readOnlyHint: true`). 
 
 ### Connecting from any MCP client
 
-- Endpoint: `https://mcp.imzala.net/mcp` (full 24-tool archive, OAuth 2.1 / Bearer key)
+- Endpoint: `https://mcp.imzala.net/mcp` (full 26-tool archive, OAuth 2.1 / Bearer key)
 - Zero-auth public calculator endpoint: `https://mcp.imzala.net/hesaplama` (exposes `sure_hesapla` and 19-mode `hukuk_hesapla` with no sign-in required)
 - Transport: Streamable HTTP
 - Authorization: OAuth 2.1 with sign-in by e-mail code, or a personal API key sent as a Bearer token
