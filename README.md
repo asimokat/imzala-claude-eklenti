@@ -97,6 +97,8 @@ The server exposes 26 tools. Twenty-five are read-only (`readOnlyHint: true`). `
 - MCP Registry name: `net.imzala/ictihat`
 - Glama connector: [![imzala.net MCP connector](https://glama.ai/mcp/connectors/net.imzala/ictihat/badges/score.svg)](https://glama.ai/mcp/connectors/net.imzala/ictihat)
 - Product Hunt: [![imzala.net on Product Hunt](https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1332561&theme=neutral)](https://www.producthunt.com/products/imzala-net?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-imzala-net)
+- Google Workspace Add-on (Gmail, Docs, Sheets, Calendar) — available from the Google Workspace Marketplace: [![Get it from the Google Workspace Marketplace](https://workspace.google.com/static/img/marketplace/en/gwmBadge.svg)](https://workspace.google.com/marketplace/app/imzalanet_legal_tax_tr/493099381807)
+  <sub>Google Workspace Marketplace and the Google Workspace Marketplace logo are trademarks of Google LLC.</sub>
 
 Clients that support remote servers and OAuth need only the URL; they start the sign-in on first use. The configuration format depends on the client. A common form:
 
