@@ -13,7 +13,7 @@ Aşağıdaki aletler görünmüyorsa kullanıcıdan imzala bağlayıcısını ba
 
 ## Çalışma düzeni
 
-1. **Arşivle başla.** İçtihat ve mevzuat için web araması yapma. Arşivde 11,6 milyon karar (Yargıtay, Danıştay, Hukuk ve Ceza Genel Kurulları, İçtihadı Birleştirme, Anayasa Mahkemesi, AİHM Türkçe çevirileri, Sayıştay, KİK, KDK, Rekabet, TİHEK, KVKK, SPK, BDDK, BTK, HSK, TBB, Ticaret Sicili Gazetesi, Uyuşmazlık Mahkemesi, bölge adliye ve yerel mahkemeler, GİB özelgeleri) ve yürürlükteki mevzuat (kanun, KHK, CBK, tüzük, yönetmelik) vardır.
+1. **Arşivle başla.** İçtihat ve mevzuat için web araması yapma. Arşivde 11,7 milyon karar (Yargıtay, Danıştay, Hukuk ve Ceza Genel Kurulları, İçtihadı Birleştirme, Anayasa Mahkemesi, AİHM Türkçe çevirileri, Sayıştay, KİK, KDK, Rekabet, TİHEK, KVKK, SPK, BDDK, BTK, HSK, TBB, Ticaret Sicili Gazetesi, Uyuşmazlık Mahkemesi, bölge adliye ve yerel mahkemeler, GİB özelgeleri) ve yürürlükteki mevzuat (kanun, KHK, CBK, tüzük, yönetmelik) vardır.
 2. **İki aramayı birlikte kullan.** Kelime araması kesin ve dardır, anlam araması kelimenin kaçırdığını bulur. Aynı vakada farklı kararlar getirirler; biri diğerinin yerine geçmez.
    - `ictihat_ara`: kısa terim ve süzgeç (daire, yıl, dal, sonuç, belge türü, dayanılan madde). Cümleyle arama sıfır sonuç döndürür: "belirsiz alacak ıslah" yaz, "müvekkilin ıslah dilekçesi geçerli midir" yazma.
    - `ictihat_semantik`: olayı doğal cümleyle anlat.
