@@ -1,8 +1,8 @@
 {
   "name": "imzala",
-  "displayName": "imzala.net Türk İçtihat Arşivi",
-  "version": "0.2.7",
-  "description": "GÜNLÜK GÜNCELLENİR, HEP TAZE. imzala.net içtihat, kanun, sözleşme, arabuluculuk ve vergi/özelge arşivini (11,7 milyon yargı ve kurul kararı, madde madde mevzuat, künye ve tırnak içi alıntı/karşı oy denetçisi, 19 modlu hesaplama/süre motoru ve atıf ağı) Claude'a bağlar; araştırma, sözleşme/arabuluculuk ve dilekçe yazımı skill'leri içerir.",
+  "displayName": "imzala: Hukuk, Karar & Kanun",
+  "version": "0.2.8",
+  "description": "GÜNLÜK GÜNCELLENİR, HEP TAZE. Avukatlar ve arabulucular için imzala.net hukuk, içtihat, kanun, sözleşme ve arabuluculuk arşivini (11,7 milyon yargı ve kurul kararı, madde madde mevzuat, künye ve tırnak içi alıntı/karşı oy denetçisi, 19 modlu hesaplama/süre motoru ve atıf ağı) Claude'a bağlar; araştırma, sözleşme/arabuluculuk ve dilekçe yazımı skill'leri içerir.",
   "author": {
     "name": "imzala.net",
     "url": "https://imzala.net"
@@ -10,7 +10,7 @@
   "homepage": "https://imzala.net/yapay-zeka",
   "repository": "https://github.com/asimokat/imzala-claude-eklenti",
   "license": "MIT",
-  "keywords": ["hukuk", "avukat", "arabulucu", "içtihat", "mevzuat", "kanun", "karar", "sözleşme", "yargıtay", "danıştay", "dilekçe", "mali müşavir", "vergi", "özelge", "türk hukuku", "turkish law", "case law"],
+  "keywords": ["hukuk", "avukat", "arabulucu", "arabuluculuk", "içtihat", "ictihat", "mevzuat", "kanun", "karar", "emsal karar", "yargı", "yargıtay", "danıştay", "aym", "sözleşme", "dilekçe", "mütalaa", "icra", "tazminat", "kira", "türk hukuku", "turkish law", "case law", "legal", "contract"],
   "icon": "./assets/imzala-ictihat-512.png",
   "documentationUrl": "https://imzala.net/yapay-zeka",
   "supportUrl": "https://imzala.net/yardim",

@@ -8,6 +8,8 @@ Bu eklenti imzala.net içtihat ve mevzuat arşivini Claude'a bağlar. Arşivde 1
 
 **English:** [tools, connection and sign-in for any MCP client](#english)
 
+*(SMMM, YMM ve muhasebe büroları için özel Mali Müşavir & Vergi Claude eklentisi: [asimokat/imzala-musavir-claude](https://github.com/asimokat/imzala-musavir-claude))*
+
 ## Eklentide ne var
 
 | Parça | Ne yapar |
