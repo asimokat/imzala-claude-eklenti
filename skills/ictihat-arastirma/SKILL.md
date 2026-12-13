@@ -1,6 +1,6 @@
 ---
 name: ictihat-arastirma
-description: Türk hukukunda içtihat, emsal karar, mevzuat maddesi, kurul kararı ya da süre/tarife hesabı sorusunda imzala.net arşiviyle araştırma yöntemi. İki arama birlikte, okumadan atıf yok, künye doğrulanır.
+description: Türk hukukunda içtihat, emsal karar, mevzuat maddesi, kurul kararı ya da süre/tarife hesabı sorusunda imzala arşiviyle araştırma yöntemi. İki arama birlikte, okumadan atıf yok, künye doğrulanır.
 ---
 
 # İçtihat ve mevzuat araştırması
@@ -9,7 +9,7 @@ Bu skill, imzala içtihat ve mevzuat bağlayıcısının 26 aletiyle Türk hukuk
 
 ## Bağlayıcı bağlı değilse
 
-Aşağıdaki aletler görünmüyorsa kullanıcıdan imzala bağlayıcısını bağlamasını iste: eklentinin **Connectors** sekmesi → bağlan → imzala.net sayfasında e-posta → gelen 6 haneli kod. Bağlantı yokken ezberden karar, kanun maddesi, künye ya da alıntı yazma.
+Aşağıdaki aletler görünmüyorsa kullanıcıdan imzala bağlayıcısını bağlamasını iste: eklentinin **Connectors** sekmesi → bağlan → imzala giriş sayfasında e-posta → gelen 6 haneli kod. Bağlantı yokken ezberden karar, kanun maddesi, künye ya da alıntı yazma.
 
 ## Çalışma düzeni
 
@@ -23,7 +23,7 @@ Aşağıdaki aletler görünmüyorsa kullanıcıdan imzala bağlayıcısını ba
 6. **Çevreyi ve atıf ağını tara.** İşe yarayan bir karar için `benzer_kararlar` ile aynı dayanağa oturan emsalleri, `karar_atiflari` ile kararlar arası çift yönlü atıf ağını ("bu karara sonradan hangi kararlar atıf yaptı" ve "bu karar hangilerine atıf yapıyor" — Yargıtay, Danıştay, HGK, İBK, BAM ve AYM) sorgula.
 7. **Süre, parasal hesap ve infazı deterministik aletle yap.** Usul ve icra sürelerini (UETS `+5 gün`, adli/mali tatil, İİK m.78/89/106 ve resmî/dinî bayram kaydırması dahil) `sure_hesapla` ile; dönem kırılımlı faiz (`3095`, `6183`, `VUK`, TBK m.100 kısmi ödeme mahsubu dahil), 2026–2027 AAÜT vekâlet ücreti (m.16 arabuluculuk, kısmi kabul/ret, m.6/m.7 usul indirimleri, m.22 seri dava dahil), 2026 Arabuluculuk Asgari Ücret Tarifesi ve dava şartı süreleri (`arabuluculuk`), işçilik kıdem/ihbar/yıllık izin/fazla çalışma alacakları (`iscilik`), TRH-2010 aktüerya iş göremezlik/destek tazminatı (`aktuerya`), TMK m.218–241 mal rejimi katılma/DAPA ve 2. HD kredili mal (`mal_rejimi`), TMK m.495–506 miras ve saklı pay (`miras`), TCK m.66–68 / TBK / KTK zamanaşımı (`zamanasimi`), icra dosyası kapak hesabı (`icra_kapak`), TBK m.344 TÜFE kira artışı (`kira_artis`), kümülatif maaş ve SGK maliyeti (`bordro`), kasa/ortaklar adat faizi (`adat`), kurumlar vergisi/KKEG (`kurumlar_vergisi`), 2026 yargı/icra harçları + gider avansı, SMM, KDV tevkifatı ve 5275 s. CGTİK ceza infaz / içtima / lehe yasa hesabını `hukuk_hesapla` ile yap; endeks, kur, oran, vergi takvimi ve 22 resmî rakam cetvelini (kıdem tavanı, asgari ücret, PEK/SGK, İPC, yeniden değerleme vb.) `veri_getir` ile al.
 8. **Kapsamlı soruda derin araştırma yap.** Tek aramaya sığmayan soruda `arastirma_baslat` ile işi başlat, sonucu `arastirma_sonuc` ile al. İş genelde 4 dakika sürer; "SÜRÜYOR" cevabında aynı iş kimliğiyle yeniden çağır.
-9. **Sohbette kaynak görünürlüğünü koru.** Canlı adım veya ilerleme göstergesi olan ortamlarda adım başlıklarında **imzala.net Türk İçtihat Arşivi** adını açıkça yaz (ör. "imzala.net Türk İçtihat Arşivi'nden emsal tarama", "imzala.net Arşivi'nden künye ve alıntı doğrulama"). Sohbet cevabının veya araştırma raporunun başında `> **Kaynak ve Doğrulama:** imzala.net Türk İçtihat ve Mevzuat Arşivi` rozetini göster; sohbette veya araştırma raporunda aktarılan her yargı ve kurul kararını **imzala.net Türk İçtihat Arşivi'nden derlenen karar** etiketiyle, sunucunun döndürdüğü imzala.net doğrulama bağlantısı ve resmî kaynak bağlantısıyla birlikte sun; süre, faiz, harç ve cetvel çıktılarında `Kaynak: imzala.net` satırını belirt. Mahkemeye veya kuruma sunulacak resmî dilekçe, layiha, ihtarname, sözleşme ve `.udf` dosyalarının metnine ise ASLA `imzala.net` adı, internet adresi ya da belge kimliği (`documentId`) yazma.
+9. **Sohbette kaynak görünürlüğünü koru.** Canlı adım veya ilerleme göstergesi olan ortamlarda adım başlıklarında **imzala Türk İçtihat Arşivi** adını açıkça yaz (ör. "imzala Türk İçtihat Arşivi'nden emsal tarama", "imzala Arşivi'nden künye ve alıntı doğrulama"). Sohbet cevabının veya araştırma raporunun başında `> **Kaynak ve Doğrulama:** imzala Türk İçtihat ve Mevzuat Arşivi` rozetini göster; sohbette veya araştırma raporunda aktarılan her yargı ve kurul kararını **imzala Türk İçtihat Arşivi'nden derlenen karar** etiketiyle, sunucunun döndürdüğü doğrulama bağlantısı ve resmî kaynak bağlantısıyla birlikte sun; süre, faiz, harç ve cetvel çıktılarında `Kaynak: imzala` satırını belirt. Mahkemeye veya kuruma sunulacak resmî dilekçe, layiha, ihtarname, sözleşme ve `.udf` dosyalarının metnine ise ASLA `imzala` adı, internet adresi ya da belge kimliği (`documentId`) yazma.
 
 ## Hangi alet ne zaman
 
@@ -55,7 +55,7 @@ Aşağıdaki aletler görünmüyorsa kullanıcıdan imzala bağlayıcısını ba
 
 ## Dikkat edilecekler
 
-- **Aletleri sırayla çağır.** Sunucu bir hesaptan aynı anda sınırlı sayıda çağrı çalıştırır; fazlası sıraya girer, süren çağrı uzarsa "Aynı anda en çok … çağrı" hatasıyla döner. Bu hatada öncekinin bitmesini bekleyip yeniden çağır. Dakikalık istek tavanı dolarsa doğrulanamayan künyeleri kullanıcıya açıkça söyle. Bir alet cevabının başında "imzala.net bildirimi" varsa kullanıcıya aynen ilet.
+- **Aletleri sırayla çağır.** Sunucu bir hesaptan aynı anda sınırlı sayıda çağrı çalıştırır; fazlası sıraya girer, süren çağrı uzarsa "Aynı anda en çok … çağrı" hatasıyla döner. Bu hatada öncekinin bitmesini bekleyip yeniden çağır. Dakikalık istek tavanı dolarsa doğrulanamayan künyeleri kullanıcıya açıkça söyle. Bir alet cevabının başında "imzala bildirimi" varsa kullanıcıya aynen ilet.
 - **Tırnak içine yalnız birebir söz al.** Karar veya kanun metninde aynen geçmeyen ifadeyi tırnağa koyma. Özetlediğin görüşü, karşı oy dahil, tırnaksız yaz.
 - **Teklif kanun değildir.** `hukuk_gundemi` ile gelen kanun teklifi yasalaşmamıştır ve dilekçeye dayanak yapılmaz. Anılacaksa durumuyla birlikte yazılır: KOMİSYONDA, GÜNDEMDE ya da KANUNLAŞTI.
 - **Sayıyı ve süreyi hafızadan yazma.** Usul süresi `sure_hesapla`, faiz/tarife/harç/tevkifat/infaz `hukuk_hesapla`, faiz oranı/endeks/kur/cetvel `veri_getir` ile alınır ve kaynağı yazılır.
