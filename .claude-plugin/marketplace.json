@@ -1,8 +1,7 @@
 {
   "name": "imzala",
   "owner": {
-    "name": "imzala.net",
-    "url": "https://imzala.net"
+    "name": "imzala.net"
   },
   "description": "imzala.net'in Claude eklentileri.",
   "plugins": [
