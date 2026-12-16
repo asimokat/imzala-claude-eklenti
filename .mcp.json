@@ -2,7 +2,9 @@
   "mcpServers": {
     "imzala": {
       "type": "http",
-      "url": "https://mcp.imzala.net/mcp"
+      "url": "https://mcp.imzala.net/mcp",
+      "title": "imzala Türk İçtihat ve Mevzuat Arşivi",
+      "description": "11,7 milyon Türk yargı ve kurul kararı, yürürlükteki mevzuat, künye ve karşı oy alıntı denetimi, 19 modlu deterministik hukuk ve süre hesaplama motoru."
     }
   }
 }
