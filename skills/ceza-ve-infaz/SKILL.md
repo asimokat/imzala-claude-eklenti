@@ -1,7 +1,6 @@
 ---
 name: ceza-ve-infaz
 description: "5237 sayılı TCK, 5271 sayılı CMK ve 5275 sayılı Ceza İnfaz Kanunu kapsamında suç unsurları analizi, tutukluluğa ve adli kontrole itiraz, savunma, istinaf/temyiz/kanun yararına bozma dilekçesi, uzlaştırma, TCK dava/ceza zamanaşımı ve koşullu salıverilme / denetimli serbestlik / içtima / lehe yatar hesabını imzala motoruyla yürütür."
-argument-hint: "[suç vasfı, tutuklama/karar tarihi veya ceza miktarı] [--infaz] [--udf]"
 ---
 
 # imzala Ceza Hukuku, Savunma ve 5275 Ceza İnfaz / Yatar Hesabı (`/imzala:ceza-ve-infaz`)
@@ -20,7 +19,6 @@ Bu skill, müdafi ve katılan vekilleri için soruşturma ve kovuşturma aşamal
 
 ## Zorunlu Sohbet Çıktı Şablonu (Atlanamaz)
 
-```markdown
 > **imzala Türk İçtihat ve Mevzuat Arşivi** · Ceza Hukuku, Savunma ve İnfaz Çalışması *(Avukat incelemesi için taslaktır)*
 > **İncelenen Suç / Aşama:** [...] · **Çalışan imzala Motorları:** [`hukuk_hesapla (infaz/zamanasimi)` · `sure_hesapla` · `kunye_dogrula`]
 
@@ -28,18 +26,17 @@ Bu skill, müdafi ve katılan vekilleri için soruşturma ve kovuşturma aşamal
 
 | Hesap Kalemi | Suç Tarihi / Ceza / Oran | Hesaplanan Tarih veya Süre | imzala Doğrulama Kaynağı |
 |---|---|---|---|
-| [Örn. Koşullu Salıverilme / Net Yatar] | [...] | **[Yıl/Ay/Gün veya Tarih]** `[imzala Hesap Motoru]` | `hukuk_hesapla (infaz)` (`5275 s.K.`) |
-| [Örn. İtiraz / İstinaf Son Günü veya Zamanaşımı] | [...] | **[GG.AA.YYYY]** `[imzala Süre Motoru]` | `sure_hesapla` / `hukuk_hesapla (zamanasimi)` |
+| [Örn. Koşullu Salıverilme / Net Yatar] | [...] | **[Yıl/Ay/Gün veya Tarih]** `[imzala Hesap Motoru]` | `hukuk_hesapla (infaz)` (`5275 sayılı Kanun`) |
+| [Örn. İtiraz / İstinaf Son Günü veya Zamanaşımı] | [...] | **[GG/AA/YYYY]** `[imzala Süre Motoru]` | `sure_hesapla` / `hukuk_hesapla (zamanasimi)` |
 
 ### 2. Suç Unsurları ve Doğrulanmış CGK / Ceza Dairesi / AYM Emsalleri
 - **[5237 s. TCK / 5271 s. CMK m. ...]** `[imzala Mevzuat Arşivi]`: [...]
-- **[Yargıtay ... CD / CGK / AYM, GG.AA.YYYY, E./K.]** — **[imzala Türk İçtihat Arşivi · Doğrulandı]**: [İlke + birebir alıntı + doğrulama ve resmî kaynak bağlantıları]
+- **[Yargıtay ... CD / CGK / AYM, GG/AA/YYYY, E./K.]** — **[imzala Türk İçtihat Arşivi · Doğrulandı]**: [İlke + birebir alıntı + doğrulama ve resmî kaynak bağlantıları]
 
-### 3. Savunma / Tutukluluğa İtiraz / Kanun Yolu Dilekçesi *(UYAP `.udf` İçin Temiz Metin)*
+### 3. Savunma / Tutukluluğa İtiraz / Kanun Yolu Dilekçesi *(UYAP UDF İçin Temiz Metin)*
 *(Not: Aşağıdaki resmî dilekçe metni hiçbir internet adresi, belge kimliği ve `imzala` adı içermez.)*
 
 > [Sulh Ceza Hâkimliğine / Ağır Ceza veya Asliye Ceza Mahkemesine / BAM Ceza Dairesine sunulacak temiz metin...]
 
 ---
 *Kaynak ve Doğrulama: **imzala Türk İçtihat ve Mevzuat Arşivi***
-```

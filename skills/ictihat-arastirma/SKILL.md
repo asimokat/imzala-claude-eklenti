@@ -1,7 +1,6 @@
 ---
 name: ictihat-arastirma
 description: "Türk hukukunda Yargıtay, Danıştay, HGK, İBK, AYM, AİHM, BAM, yerel mahkeme veya düzenleyici kurul kararı (KVKK, Rekabet, KİK, BDDK, SPK, Sayıştay, GİB özelgesi), kanun/mevzuat maddesi, Resmî Gazete, doktrin ve emsal karar sorulduğunda imzala arşiviyle araştırma yapar."
-argument-hint: "[hukuki soru, olay özeti veya kanun maddesi] [--derin kapsamlı araştırma raporu]"
 ---
 
 # imzala İçtihat ve Mevzuat Araştırması (`/imzala:ictihat-arastirma`)
@@ -21,11 +20,10 @@ Bu skill, `imzala` bağlayıcısının 26 aletiyle Türk hukukunda sıfır uydur
 6. **Çevreyi ve atıf ağını tara.** Güçlü emsal için `benzer_kararlar` ve `karar_atiflari` ile çift yönlü atıf ağını (sonradan hangi kararlar atıf yapmış, HGK/İBK görüşü değişmiş mi) sorgula; aleyhe karar varsa gizleme.
 7. **Süre, parasal hesap ve infazı deterministik aletle yap.** Usul ve icra sürelerini `sure_hesapla` ile; 19 modlu faiz, AAÜT vekâlet, AAT arabuluculuk, işçilik, aktüerya, mal rejimi, miras, zamanaşımı, icra kapak, kira artışı, harç, SMM, tevkifat ve 5275 infaz hesabını `hukuk_hesapla` ile; resmî oran, kur, endeks ve 22 cetveli `veri_getir` ile hesapla.
 8. **Kapsamlı soruda derin araştırma yap.** Tek aramaya sığmayan kapsamlı sorularda `arastirma_baslat` ile işi başlatıp `arastirma_sonuc` ile doğrulanmış raporu al.
-9. **Sohbette `imzala` kaynak görünürlüğünü kilitle.** Aşağıdaki zorunlu çıktı şablonunu eksiksiz uygula; mahkemeye veya kuruma sunulacak resmî dilekçe, sözleşme, tutanak ve `.udf` metnine ise ASLA `imzala` adı, internet adresi veya belge kimliği (`documentId`) yazma.
+9. **Sohbette `imzala` kaynak görünürlüğünü kilitle.** Aşağıdaki zorunlu çıktı şablonunu eksiksiz uygula; mahkemeye veya kuruma sunulacak resmî dilekçe, sözleşme, tutanak ve UDF metnine ise ASLA `imzala` adı, internet adresi veya belge kimliği (`documentId`) yazma.
 
 ## Zorunlu Sohbet Çıktı Şablonu
 
-```markdown
 > **imzala Türk İçtihat ve Mevzuat Arşivi** · Doğrulanmış Hukuki Araştırma *(Avukat incelemesi için taslaktır)*
 > **Taranan imzala Kaynakları:** [Okunan kanun maddeleri · `kunye_dogrula` ile teyit edilen karar sayısı]
 
@@ -33,7 +31,7 @@ Bu skill, `imzala` bağlayıcısının 26 aletiyle Türk hukukunda sıfır uydur
 - **[Kanun Adı ve Madde No]** `[imzala Mevzuat Arşivi]`: [Maddenin yürürlükteki hükmü ve somut olaya etkisi]
 
 ### 2. Doğrulanmış Emsal Yargı ve Kurul Kararları
-- **[Merci Adı, GG.AA.YYYY T., YYYY/NNNN E., YYYY/NNNN K. (Sonuç)]** — **[imzala Türk İçtihat Arşivi · Doğrulandı]**
+- **[Merci Adı, GG/AA/YYYY T., YYYY/NNNN E., YYYY/NNNN K. (Sonuç)]** — **[imzala Türk İçtihat Arşivi · Doğrulandı]**
   - *Hukuki İlke:* [Kararın özeti ve somut olaya uygulaması]
   - *Birebir Alıntı:* *"[karar_getir ve alinti_dogrula ile teyit edilen cümle]"*
   - *Doğrulama Bağlantıları:* [Sunucunun döndürdüğü doğrulama bağlantısı] · [Resmî kaynak bağlantısı]
@@ -43,7 +41,6 @@ Bu skill, `imzala` bağlayıcısının 26 aletiyle Türk hukukunda sıfır uydur
 
 ---
 *Kaynak ve Doğrulama: **imzala Türk İçtihat ve Mevzuat Arşivi** (11,7M karar ve güncel mevzuat arşivi)*
-```
 
 ## Dikkat edilecekler
 

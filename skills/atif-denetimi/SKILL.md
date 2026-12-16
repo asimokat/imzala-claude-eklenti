@@ -1,7 +1,6 @@
 ---
 name: atif-denetimi
 description: "Dilekçe, karşı taraf layihası, bilirkişi raporu, mütalaa veya herhangi bir hukuki metindeki Yargıtay/Danıştay/AYM karar numaralarını (bu karar gerçek mi, doğru mu), kanun maddelerini ve tırnak içi alıntıları imzala arşiviyle denetler; uydurma kararları ve karşı oy (muhalefet şerhi) tuzaklarını yakalayıp mahkeme itiraz taslağı üretir."
-argument-hint: "[dilekçe/rapor metni veya Esas-Karar künyesi] [--karsi-dilekce mahkemeye itiraz bölümü yaz]"
 ---
 
 # imzala Künye, Birebir Alıntı ve Karşı Oy Denetimi (`/imzala:atif-denetimi`)
@@ -22,7 +21,6 @@ Bu skill, tek bir karar numarasının teyidinden 50 sayfalık karşı taraf dile
 
 Denetim raporunu her zaman aşağıdaki şablonla sun; tablo sütunlarındaki **`imzala`** başlığını koru, alttaki resmî mahkeme itiraz kutusunu ise tamamen markasız ve internet adressiz tut:
 
-```markdown
 > **imzala Türk İçtihat ve Mevzuat Arşivi** · Künye, Alıntı ve Karşı Oy Denetim Raporu *(Avukat incelemesi için taslaktır)*
 > **Denetim Özeti (`imzala`):** Toplam [N] atıf incelendi → [X] Doğrulandı · [Y] Karşı Oy / Çarpıtma · [Z] Arşivde Yok (Olası Uydurma)
 
@@ -36,11 +34,10 @@ Denetim raporunu her zaman aşağıdaki şablonla sun; tablo sütunlarındaki **
 - **[Atıf No]:** [Neden kusurlu olduğu — ör. 11,7M kararlık imzala arşivinde böyle bir Esas/Karar eşleşmesi bulunmadığı veya tırnak içi cümlenin karşı oy yazısından alındığı]
 
 ### 3. Mahkemeye Sunulmaya Hazır İtiraz / Beyan Bölümü *(Resmî Dilekçe İçin Temiz Metin)*
-*(Not: Aşağıdaki bölüm doğrudan cevap/beyan dilekçenize veya `.udf` dosyanıza kopyalanmak üzere hiçbir internet adresi, belge kimliği ve arşiv adı içermeden hazırlanmıştır.)*
+*(Not: Aşağıdaki bölüm doğrudan cevap/beyan dilekçenize veya UDF dosyanıza kopyalanmak üzere hiçbir internet adresi, belge kimliği ve arşiv adı içermeden hazırlanmıştır.)*
 
 > **KARŞI YANIN DAYANDIĞI YARGI KARARLARINA İLİŞKİN BEYAN VE İTİRAZLARIMIZ**
 > 1. [Sade, ağırbaşlı Türk hukuk diliyle mahkemeye hitaben yazılmış itiraz paragrafları...]
 
 ---
 *Kaynak ve Doğrulama: **imzala Türk İçtihat ve Mevzuat Arşivi** (`metinden_atif_denetle` · `kunye_dogrula` · `alinti_dogrula`)*
-```

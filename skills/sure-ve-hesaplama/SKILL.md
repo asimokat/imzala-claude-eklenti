@@ -1,7 +1,6 @@
 ---
 name: sure-ve-hesaplama
 description: "Türk hukukunda UETS ve adli tatil dahil usul ve icra süreleri (istinaf, temyiz, ödeme emrine itiraz, haciz/satış isteme), dönem kırılımlı yasal/ticari/avans faizi, TBK m.100 kısmi ödeme, icra kapak, AAÜT vekâlet ücreti, yargı harcı ve gider avansı, mal rejimi (katılma/DAPA), miras payı, TRH-2010 aktüerya, zamanaşımı ve 5275 ceza infaz/yatar hesabı sorulduğunda imzala deterministik motoruyla hesaplar."
-argument-hint: "[tebliğ tarihi veya hesaplanacak alacak/ceza/miras bilgileri]"
 ---
 
 # imzala Deterministik Süre, İcra, Tazminat, Miras ve İnfaz Hesaplama (`/imzala:sure-ve-hesaplama`)
@@ -29,7 +28,6 @@ Hiçbir tarihi, faiz oranını, harcı, tarife dilimini, miras kesrini veya infa
 
 Her kritik rakamın ve tarihin hemen yanına **`[imzala Süre Motoru]`**, **`[imzala Hesap Motoru]`** veya **`[imzala Resmî Cetvel]`** etiketini yapıştır (etiketi yalnız paragraf sonuna bırakma):
 
-```markdown
 > **imzala Türk İçtihat ve Mevzuat Arşivi** · Deterministik Süre ve Hukuk Hesaplaması *(Avukat incelemesi için taslaktır)*
 > **Çalışan imzala Motoru:** [`sure_hesapla` / `hukuk_hesapla (<mod>)` / `veri_getir`] · **Yasal Dayanak:** [Kanun ve Madde]
 
@@ -37,7 +35,7 @@ Her kritik rakamın ve tarihin hemen yanına **`[imzala Süre Motoru]`**, **`[im
 
 | Hesap Kalemi / Aşama | Girdi / Dönem / Oran | Hesaplanan Değer | imzala Doğrulama Kaynağı |
 |---|---|---|---|
-| [Ana Sonuç / Kesin Son Gün] | [...] | **[GG.AA.YYYY veya Tutar TL / Kesir]** `[imzala Süre / Hesap Motoru]` | [`sure_hesapla` / `hukuk_hesapla`] |
+| [Ana Sonuç / Kesin Son Gün] | [...] | **[GG/AA/YYYY veya Tutar TL / Kesir]** `[imzala Süre / Hesap Motoru]` | [`sure_hesapla` / `hukuk_hesapla`] |
 | [Alt Kalem / Tatil Kaydırması / Faiz Dilimi] | [...] | **[Değer]** `[imzala Hesap Motoru]` | [Resmî Tarife / Cetvel — `imzala`] |
 
 ### Usul ve Uygulama Notları
@@ -45,4 +43,3 @@ Her kritik rakamın ve tarihin hemen yanına **`[imzala Süre Motoru]`**, **`[im
 
 ---
 *Kaynak ve Hesaplama: **imzala Türk İçtihat ve Mevzuat Arşivi** (Deterministik Hukuk Motoru)*
-```

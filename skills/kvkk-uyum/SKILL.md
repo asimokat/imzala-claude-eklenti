@@ -1,7 +1,6 @@
 ---
 name: kvkk-uyum
 description: "6698 sayılı KVKK, Kişisel Verileri Koruma Kurulu kararları ve düzenleyici kurul kararları (Rekabet, BDDK, SPK, BTK, Reklam Kurulu) kapsamında DPA (veri işleme sözleşmesi), aydınlatma ve açık rıza metni, yurt dışına veri aktarımı, ilgili kişi başvurusu yanıtı, veri ihlali ve yapay zekâ kullanım uyumu incelemesini imzala arşiviyle yapar."
-argument-hint: "[aydınlatma metni, DPA, başvuru veya politika] [--tur dpa|aydinlatma|ilgili-kisi|veri-ihlali|yapay-zeka]"
 ---
 
 # imzala KVKK, Veri Gizliliği, Yapay Zekâ ve Regülasyon Uyumu (`/imzala:kvkk-uyum`)
@@ -23,7 +22,6 @@ Bu skill, şirket hukuk müşavirleri, veri koruma danışmanları ve avukatlar 
 
 ## Zorunlu Sohbet Çıktı Şablonu (Atlanamaz)
 
-```markdown
 > **imzala Türk İçtihat ve Mevzuat Arşivi** · KVKK ve Regülasyon Uyum İncelemesi *(Avukat incelemesi için taslaktır)*
 > **İncelenen Metin / Süreç:** [...] · **Taranan imzala Kaynakları:** [6698 s. KVKK m. ... · KVKK Kurul / AYM kararları]
 
@@ -46,4 +44,3 @@ Bu skill, şirket hukuk müşavirleri, veri koruma danışmanları ve avukatlar 
 
 ---
 *Kaynak ve Doğrulama: **imzala Türk İçtihat ve Mevzuat Arşivi***
-```

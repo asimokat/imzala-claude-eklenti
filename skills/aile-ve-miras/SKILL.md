@@ -1,7 +1,6 @@
 ---
 name: aile-ve-miras
 description: "4721 sayılı Türk Medeni Kanunu (TMK) kapsamında çekişmeli ve anlaşmalı boşanma protokolü, velayet, nafaka, maddi/manevi tazminat, ziynet eşyası alacağı, TMK m.218-241 edinilmiş mallara katılma/DAPA ve 2. HD kredili mal tasfiyesi ile TMK m.495-506 miras payları, saklı pay/tenkis ve muris muvazaası hesabını imzala motoruyla yürütür."
-argument-hint: "[boşanma, mal rejimi veya miras uyuşmazlığı özeti] [--hesap mal-rejimi|miras] [--udf]"
 ---
 
 # imzala Aile Hukuku, Mal Rejimi Tasfiyesi ve Miras / Tenkis (`/imzala:aile-ve-miras`)
@@ -20,7 +19,6 @@ Bu skill, aile ve miras hukuku davalarında hem Yargıtay 2. Hukuk Dairesi / 7. 
 
 ## Zorunlu Sohbet Çıktı Şablonu (Atlanamaz)
 
-```markdown
 > **imzala Türk İçtihat ve Mevzuat Arşivi** · Aile Hukuku, Mal Rejimi ve Miras Çalışması *(Avukat incelemesi için taslaktır)*
 > **Uyuşmazlık Konusu:** [...] · **Çalışan imzala Motorları:** [`hukuk_hesapla (mal_rejimi/miras)` · `kunye_dogrula` · `mevzuat_getir`]
 
@@ -32,13 +30,12 @@ Bu skill, aile ve miras hukuku davalarında hem Yargıtay 2. Hukuk Dairesi / 7. 
 
 ### 2. Yürürlükteki TMK Hükmü ve Doğrulanmış Yargıtay Emsalleri
 - **[4721 s. TMK m. ...]** `[imzala Mevzuat Arşivi]`: [...]
-- **[Yargıtay 2. HD / HGK, GG.AA.YYYY, E./K.]** — **[imzala Türk İçtihat Arşivi · Doğrulandı]**: [İlke + doğrulama ve resmî kaynak bağlantıları]
+- **[Yargıtay 2. HD / HGK, GG/AA/YYYY, E./K.]** — **[imzala Türk İçtihat Arşivi · Doğrulandı]**: [İlke + doğrulama ve resmî kaynak bağlantıları]
 
-### 3. Anlaşmalı Boşanma Protokolü veya Dava Dilekçesi *(UYAP `.udf` İçin Temiz Metin)*
+### 3. Anlaşmalı Boşanma Protokolü veya Dava Dilekçesi *(UYAP UDF İçin Temiz Metin)*
 *(Not: Aşağıdaki resmî protokol veya dilekçe metni hiçbir internet adresi, belge kimliği ve `imzala` adı içermez.)*
 
 > [Velayet, kişisel ilişki gün/saatleri, nafaka ve TÜFE artış oranı, tazminat ve mal rejimi tasfiyesini eksiksiz düzenleyen temiz metin...]
 
 ---
 *Kaynak ve Doğrulama: **imzala Türk İçtihat ve Mevzuat Arşivi***
-```
