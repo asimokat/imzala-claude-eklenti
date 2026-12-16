@@ -1,7 +1,7 @@
 {
   "name": "imzala",
   "displayName": "imzala: Hukuk, Karar & Kanun",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "GÜNLÜK GÜNCELLENİR, HEP TAZE. Avukatlar, şirket müşavirleri ve arabulucular için imzala Türk İçtihat ve Mevzuat Arşivini (11,7 milyon yargı ve kurul kararı, yürürlükteki mevzuat, künye ve karşı oy denetçisi, 19 modlu hesaplama/süre motoru, TÜRKPATENT bültenleri) Claude'a bağlar; Türk hukukunun tüm dallarında 15 hazır uzmanlık becerisi ve 4 denetim alt-ajanı içerir.",
   "author": {
     "name": "imzala"
@@ -53,5 +53,5 @@
     "privacy",
     "compliance"
   ],
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./assets/imzala-ictihat-512.png"
 }
