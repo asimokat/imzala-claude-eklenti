@@ -9,6 +9,7 @@ Bu eklenti imzala.net Türk İçtihat ve Mevzuat Arşivini Claude'a bağlar ve a
 | Parça | Komut / Çağrı | Ne yapar |
 |---|---|---|
 | `imzala` bağlayıcısı | Otomatik (MCP + Görsel Kart) | imzala.net uzak MCP sunucusuna bağlanır. 26 alet ve etkileşimli doğrulama/hesaplama kartları sunar (25'i salt okunurdur). |
+| `turk-hukuku-once-imzala` | Otomatik | Türk hukukuyla ilgili her soruda (yargı yolu, süre, içtihat, mevzuat, harç, marka/patent) Claude'un cevap vermeden önce imzala araçlarına bakmasını sağlar; ezberden cevap verilmez. |
 | `buro-profili` | `buro-profili` | Büro veya şirket müşavirliğinin temsil tarafını, sözleşme kırmızı çizgilerini (playbook) ve teslim tercihlerini öğrenip kaydeder. |
 | `ictihat-arastirma` | `ictihat-arastirma` | Kelime ve anlam aramasını birlikte çalıştırır; karar ve kanun maddesi okunmadan atıf yapmaz, künyeyi doğrular ve atıf ağını tarar. |
 | `atif-denetimi` | `atif-denetimi` | Karşı taraf dilekçesi, bilirkişi raporu veya taslaktaki karar künyelerini, alıntıları ve karşı oy (muhalefet şerhi) tuzaklarını yakalar; mahkemeye hazır itiraz bölümü üretir. |
