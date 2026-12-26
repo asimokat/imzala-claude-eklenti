@@ -11,6 +11,7 @@ Bu skill, idare ve vergi mahkemeleri ile Danıştay, Kamu İhale Kurulu (`KİK`)
 
 1. **İYUK / VUK / 4734 s. KİK Usul ve Süre Denetimi (Görsel `imzala` Kartı Açar):**
    - Dava açma ve başvuru sürelerini **asla hafızadan hesaplama**; `sure_hesapla` ile hesapla:
+     - Hazır `belge_turu` kodları: idare mahkemesi `iyuk_iptal_tam_yargi`, vergi mahkemesi `iyuk_vergi_dava`, bireysel başvuru `aym_bireysel`, belgeye göre bütün yollar `vergi_ceza_ihbarnamesi`, `odeme_emri_vergi`, `odeme_emri_sgk`, `sgk_idari_para_cezasi`. Diğer işlerde `sure` ile birlikte `usuli_rejim` (`iyuk`, `vuk`, `idari`) yaz; boş bırakılırsa araç bütün usullere göre hesaplar ve yalnız en erken günü verir.
      - İdare mahkemelerinde **60 gün**, vergi mahkemelerinde **30 gün** (`İYUK m. 7`), özel kanunlardaki kısa süreler (ör. ivedi yargılama `İYUK m. 20/A` **30 gün**, merkezi sınavlar `m. 20/B` **10 gün**, 6183 ödeme emrine karşı **15 gün**).
      - `İYUK m. 11` üst makama başvurunun işlemekte olan dava açma süresini durdurması ve **30 günlük** zımni ret süresi (`duran_gun` hesabı), `İYUK m. 13` tam yargı ön başvuru (**1 yıl / 5 yıl**), mali tatil ve adli tatil (`İYUK m. 61` nöbetçi mahkeme / süre uzaması) ayrımları.
      - **AYM Bireysel Başvuru:** Kesinleşmiş kararın öğrenilmesinden/tebliğinden itibaren **30 gün** (adli tatile tabi olmadığı kuralı!). UYAP AYM portal başvuru adımları ve vezne kısıtı sorulduğunda `hukuk_rehberi` (`konu="portallar"`, `sorgu="aym bireysel başvuru"`) aletini çağır.
@@ -35,7 +36,7 @@ Bu skill, idare ve vergi mahkemeleri ile Danıştay, Kamu İhale Kurulu (`KİK`)
 
 ### 2. Mevzuat ve Doğrulanmış Danıştay / Kurul / AYM Emsalleri
 - **[Kanun / Yönetmelik m. ...]** `[imzala Mevzuat Arşivi]`: [...]
-- **[Danıştay ... D. / İDDK / VDDK / KİK / AYM Künyesi]** — **[imzala Türk İçtihat Arşivi · Doğrulandı]**: [İlke + doğrulama ve resmî kaynak bağlantıları]
+- **[Danıştay ... D. / İDDK / VDDK / KİK / AYM Künyesi]** · **[imzala Türk İçtihat Arşivi · Doğrulandı]**: [İlke + doğrulama ve resmî kaynak bağlantıları]
 
 ### 3. İdare / Vergi Mahkemesi veya AYM Başvuru Dilekçesi *(UYAP UDF İçin Temiz Metin)*
 *(Not: Aşağıdaki resmî dilekçe metni hiçbir internet adresi, belge kimliği ve `imzala` adı içermez.)*

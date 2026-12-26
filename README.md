@@ -2,13 +2,15 @@
 
 **GÜNLÜK GÜNCELLENİR, HEP TAZE:** yeni kararlar ve Resmî Gazete her gün arşive eklenir.
 
-Bu eklenti imzala.net Türk İçtihat ve Mevzuat Arşivini Claude'a bağlar ve avukatlar, şirket hukuk müşavirleri, marka/patent vekilleri ile arabulucular için Türk hukukunun tüm ana dallarını kapsayan **15 hazır uzmanlık becerisi** sunar. Arşivde 11,7 milyon Türk yargı ve düzenleyici kurul kararı, madde madde yürürlükteki mevzuat, kararlar arası çift yönlü atıf ağı, usul/icra süresi ve 19 modlu hukuk/vergi/aktüerya/infaz hesaplayıcıları, doktrin künyeleri, Resmî Gazete tam metni, TÜRKPATENT bültenleri, WIPO MGS mal/hizmet tablosu, kanun maddesi haritası ile TCMB/TÜİK/GİB verisi ve 22 resmî rakam cetveli bulunur.
+Bu eklenti imzala.net Türk İçtihat ve Mevzuat Arşivini Claude'a bağlar ve avukatlar, şirket hukuk müşavirleri, marka/patent vekilleri ile arabulucular için Türk hukukunun tüm ana dallarını kapsayan **17 hazır beceri** sunar. Arşivde 11,7 milyon Türk yargı ve düzenleyici kurul kararı, madde madde yürürlükteki mevzuat, kararlar arası çift yönlü atıf ağı, usul/icra süresi ve 19 modlu hukuk/vergi/aktüerya/infaz hesaplayıcıları, doktrin künyeleri, Resmî Gazete tam metni, TÜRKPATENT bültenleri, WIPO MGS mal/hizmet tablosu, kanun maddesi haritası ile TCMB/TÜİK/GİB verisi ve 22 resmî rakam cetveli bulunur.
 
 ## Eklentide ne var
 
 | Parça | Komut / Çağrı | Ne yapar |
 |---|---|---|
-| `imzala` bağlayıcısı | Otomatik (MCP + Görsel Kart) | imzala.net uzak MCP sunucusuna bağlanır. 26 alet ve etkileşimli doğrulama/hesaplama kartları sunar (25'i salt okunurdur). |
+| `imzala` bağlayıcısı | Otomatik (MCP + Görsel Kart) | imzala.net uzak MCP sunucusuna bağlanır. 27 alet ve etkileşimli doğrulama/hesaplama kartları sunar (26'sı salt okunurdur). |
+| `baslarken` | `baslarken` | İlk kullanımda bağlantıyı sınar, iki hazır deneme önerir ve hangi iş için hangi becerinin kullanılacağını gösterir. |
+| `turk-hukuku-once-imzala` | Otomatik | Türk hukukuyla ilgili her soruda (yargı yolu, süre, içtihat, mevzuat, harç, marka/patent) cevaptan önce arşive bakılmasını sağlar; ezberden cevap verilmesini önler. |
 | `buro-profili` | `buro-profili` | Büro veya şirket müşavirliğinin temsil tarafını, sözleşme kırmızı çizgilerini (playbook) ve teslim tercihlerini öğrenip kaydeder. |
 | `ictihat-arastirma` | `ictihat-arastirma` | Kelime ve anlam aramasını birlikte çalıştırır; karar ve kanun maddesi okunmadan atıf yapmaz, künyeyi doğrular ve atıf ağını tarar. |
 | `atif-denetimi` | `atif-denetimi` | Karşı taraf dilekçesi, bilirkişi raporu veya taslaktaki karar künyelerini, alıntıları ve karşı oy (muhalefet şerhi) tuzaklarını yakalar; mahkemeye hazır itiraz bölümü üretir. |
@@ -23,17 +25,32 @@ Bu eklenti imzala.net Türk İçtihat ve Mevzuat Arşivini Claude'a bağlar ve a
 | `tuketici-ve-sigorta` | `tuketici-ve-sigorta` | 6502 s. TKHK tüketici hakem heyeti sınırları, Reklam Kurulu, KTK trafik kazası, Sigorta Tahkim, TRH-2010 aktüerya tazminatı ve kira tespit/tahliye davalarını yürütür. |
 | `marka-patent-fshhm` | `marka-patent-fshhm` | 6769 s. SMK, TÜRKPATENT bülten taraması ve itiraz süreleri, WIPO MGS mal/hizmet Türkçesi, yayına/YİDK'ya itiraz ve FSHHM hükümsüzlük/tecavüz davalarını yürütür. |
 | `sure-ve-hesaplama` | `sure-ve-hesaplama` | UETS ve adli tatil dahil usul/icra süreleri ile 19 modlu deterministik hukuk/vergi/infaz hesaplarını tek komutta çalıştırır. |
-| `dilekce-yazimi` | `dilekce-yazimi` | İki katmanlı Türk dilekçe biçimini (sohbette doğrulanmış kaynak özeti, resmî metinde sıfır internet adresi/marka hijyeni) ve UYAP UDF dosya biçimi tarifini içerir. |
+| `dilekce-yazimi` | `dilekce-yazimi` | İki katmanlı Türk dilekçe biçimini (sohbette doğrulanmış kaynak özeti, resmî metinde sıfır internet adresi/marka hijyeni) ve UYAP UDF dosya biçimi tarifini içerir; teslimden önce atıf, süre ve karşı taraf gözüyle üç katmanlı ön kontrol yapar. |
+
+## Kurulum
+
+Claude Code 2.1.275 ve sonrasında tek satır yeter:
+
+```text
+/plugin install imzala --marketplace asimokat/imzala-claude-eklenti
+```
+
+Daha eski sürümde önce depo eklenir, sonra eklenti kurulur:
+
+```text
+/plugin marketplace add asimokat/imzala-claude-eklenti
+/plugin install imzala@imzala
+```
 
 ## Kullanım
 
-Eklentiyi Claude'un eklenti dizininden (veya Claude Cowork / Claude Code üzerinden) ekleyin. Bağlayıcı ilk kullanımda imzala.net hesabıyla giriş ister; her kullanıcı kendi hesabıyla bağlanır. İlk kurulumdan sonra `buro-profili` komutuyla büronuzun çalışma tarafını ve sözleşme kırmızı çizgilerini tanımlayabilirsiniz. Eklentinin tüm çıktıları avukat incelemesi için hazırlanmış taslak niteliğindedir.
+Eklentiyi Claude'un eklenti dizininden (veya Claude Cowork / Claude Code üzerinden) ekleyin. Bağlayıcı ilk kullanımda imzala.net hesabıyla giriş ister; her kullanıcı kendi hesabıyla bağlanır. İlk kullanımda `baslarken` komutu bağlantıyı sınar ve ilk işi seçtirir; `buro-profili` komutuyla büronuzun çalışma tarafını ve sözleşme kırmızı çizgilerini tanımlayabilirsiniz. Eklentinin tüm çıktıları avukat incelemesi için hazırlanmış taslak niteliğindedir.
 
 ## Ne gönderir, ne saklar
 
 - Eklenti yalnız imzala.net MCP sunucusuna bağlanır. Yerel sunucu içermez.
-- Eklenti program içermez; yalnız Markdown, JSON ve simge dosyasından oluşur. UDF dönüştürme için skill'de yalnız biçim tarifi vardır.
-- Aletler arşive veri yazmaz. Derin araştırma aleti dışındaki 25 alet salt okunurdur; derin araştırma aleti bir rapor işi başlatır ve aylık kotadan düşer.
+- Eklenti program içermez; yalnız Markdown, JSON ve simge dosyasından oluşur (depodaki otomatik denetim tanımı eklentinin parçası değildir, bilgisayarınızda çalışmaz). UDF dönüştürme için skill'de yalnız biçim tarifi vardır.
+- Aletler arşive veri yazmaz. Derin araştırma aleti dışındaki 26 alet salt okunurdur; derin araştırma aleti bir rapor işi başlatır ve aylık kotadan düşer.
 - Arama ve hesaplama aletlerinin sorgu metni sunucuda kaydedilmez. Günlükte yalnız hesap kimliği, alet adı, istemci yazılımının adı, süre, cevap boyutu, hata durumu ve kota sayaçları tutulur (90 gün).
 - Tek istisna derin araştırmadır: sorunun ilk 300 karakteri iş kaydına yazılır ve araştırma Google Gemini ile yürütülür.
 - Privacy policy / gizlilik bildirimi: [Privacy policy](https://imzala.net/api-gizlilik)
@@ -44,7 +61,19 @@ Hizmet ücretlidir. Her yeni hesap 14 günlük denemeyle başlar.
 
 ## English
 
-This plugin connects Claude to the imzala.net Turkish case-law and legislation archive, updated daily: 11.7 million court and regulatory-board decisions, article-level legislation, a bidirectional decision citation graph, deterministic procedural-deadline and legal-fee/interest calculators, doctrine citations, the Official Gazette full text, TÜRKPATENT bulletins, WIPO MGS Turkish goods/services terms, a statute-article map, and central-bank, statistics, and tax data. Built on the imzala.net remote MCP server (26 tools, 25 of them read-only, plus interactive MCP Apps verification and calculation cards), it ships 15 comprehensive Turkish legal practice-area skills — practice profile interview (`buro-profili`), case-law & statute research (`ictihat-arastirma`), citation & dissenting-opinion verification (`atif-denetimi`), Green/Yellow/Red contract triage & redlining (`sozlesme-inceleme`), corporate & M&A diligence (`sirketler-ve-birlesme`), KVKK data protection & AI compliance (`kvkk-uyum`), mandatory mediation & labor law (`arabuluculuk-iscilik`), enforcement & bankruptcy (`icra-ve-iflas`), criminal defense & sentence execution (`ceza-ve-infaz`), family, matrimonial property & inheritance (`aile-ve-miras`), administrative, tax & Constitutional Court litigation (`idare-ve-vergi-davasi`), consumer, insurance/actuarial & lease disputes (`tuketici-ve-sigorta`), IP, TÜRKPATENT bulletins & IP Court litigation (`marka-patent-fshhm`), deterministic deadlines & 19-mode calculations (`sure-ve-hesaplama`), and Turkish petition drafting with UYAP UDF specification (`dilekce-yazimi`). Every output is a draft for attorney review. The plugin ships no executable programs, only Markdown, JSON, and icons. The service is paid and starts with a 14-day trial. The content is in Turkish.
+This plugin connects Claude to the imzala.net Turkish case-law and legislation archive, updated daily: 11.7 million court and regulatory-board decisions, article-level legislation, a bidirectional decision citation graph, deterministic procedural-deadline and legal-fee/interest calculators, doctrine citations, the Official Gazette full text, TÜRKPATENT bulletins, WIPO MGS Turkish goods/services terms, a statute-article map, and central-bank, statistics, and tax data. Built on the imzala.net remote MCP server (27 tools, 26 of them read-only, plus interactive MCP Apps verification and calculation cards), it ships 17 Turkish legal skills: getting started (`baslarken`), an archive-first rule for every Turkish-law question (`turk-hukuku-once-imzala`), practice profile interview (`buro-profili`), case-law & statute research (`ictihat-arastirma`), citation & dissenting-opinion verification (`atif-denetimi`), Green/Yellow/Red contract triage & redlining (`sozlesme-inceleme`), corporate & M&A diligence (`sirketler-ve-birlesme`), KVKK data protection & AI compliance (`kvkk-uyum`), mandatory mediation & labor law (`arabuluculuk-iscilik`), enforcement & bankruptcy (`icra-ve-iflas`), criminal defense & sentence execution (`ceza-ve-infaz`), family, matrimonial property & inheritance (`aile-ve-miras`), administrative, tax & Constitutional Court litigation (`idare-ve-vergi-davasi`), consumer, insurance/actuarial & lease disputes (`tuketici-ve-sigorta`), IP, TÜRKPATENT bulletins & IP Court litigation (`marka-patent-fshhm`), deterministic deadlines & 19-mode calculations (`sure-ve-hesaplama`), and Turkish petition drafting with a pre-filing check and the UYAP UDF format specification (`dilekce-yazimi`). Every output is a draft for attorney review. The plugin ships no executable programs, only Markdown, JSON, and icons. The service is paid and starts with a 14-day trial. The content is in Turkish.
+
+## Güvenlik bildirimi
+
+Bu eklentide ya da bağlandığı sunucuda bir güvenlik veya gizlilik açığı bulursanız herkese açık kayıt açmadan imza@imzala.net adresine yazın. Eklenti yerel sunucu, betik ve kanca içermez.
+
+## Sürüm notları
+
+- **0.5.0:** `baslarken` ve `turk-hukuku-once-imzala` becerileri eklendi. Dilekçeye üç katmanlı ön kontrol ve usul unsurları, sözleşme incelemesine müzakere kararı ayrımı ve ölçülebilir varsayılan eşikler geldi. UDF tarifi onarıldı. Tüketici hakem heyeti sınırı ile KVKK para cezaları için doğru kaynağa yönlendirme yapıldı. Ceza muhakemesinde itiraz süresi, işe iade ve sınai mülkiyet itiraz maddeleri düzeltildi.
+- **0.4.0:** Çekişmeli dilekçe ön kontrolü, sözleşmede yapısal kırılma kontrolü, kısa anlaşma notundan tutanağa geçiş ve dış belgelere karşı güvenlik kuralı eklendi.
+- **0.3.3:** Beceriler kod bloğu ve ayar yolu içermeyen sade Markdown biçimine getirildi.
+- **0.3.0:** Beceri sayısı 15'e çıktı; sohbet özeti ile resmî metin ayrımı bütün becerilere yerleşti.
+- **0.2.4:** Alıntı doğrulama ve metinden atıf denetimi eklendi.
 
 ## Lisans
 

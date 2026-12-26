@@ -25,11 +25,13 @@ Bu referans dosyası, `/imzala:buro-profili` henüz özelleştirilmemişse veya 
 
 ## 5. Ölçülebilir Varsayılan Kırmızı Çizgi Eşikleri (Büro Özelleştirmemişse)
 
+Bu tablodaki oran ve gün sayıları kanun kuralı değil, büro kendi rakamını verene kadar kullanılacak başlangıç önerisidir; raporda "varsayılan eşik" olarak anılır. Kanundan gelen sınır son sütunda madde numarasıyla yazılıdır.
+
 | Kırmızı Çizgi Başlığı | Varsayılan Sınır / Kural | Hukuki Kontrol Notu |
 |---|---|---|
-| Sorumluluk Tavanı | Son 12 aylık sözleşme bedeli | Ağır kusur, kasıt ve gizlilik/KVKK ihlali hariç (`TBK m. 115`). |
+| Sorumluluk Tavanı | Son 12 aylık sözleşme bedeli | Ağır kusurdan sorumsuzluk anlaşması kesin hükümsüzdür (`TBK m. 115`); gizlilik ve KVKK ihlali tavanın dışında tutulur. |
 | Dolaylı Zarar ve Kâr Kaybı | Karşılıklı olarak sorumluluk kapsamı dışında tutulması | Tek taraflı istisna varsa Sarı veya Kırmızı uyarı verilir. |
-| Cezai Şart | Karşılıklı olması ve toplam bedelin `%10` ile `%20` üst sınırını aşmaması | Tacirlerde tenkis engeli nedeniyle `TTK m. 22` uyarısı eklenir. |
+| Cezai Şart | Karşılıklı olması ve toplam bedelin `%10` ile `%20` arasındaki üst sınırı aşmaması | Tacir borçlu aşırı cezanın indirilmesini isteyemez (`TTK m. 22`); bu uyarı eklenir. |
 | Otomatik Yenileme ve Fesih İhbarı | En az `30 gün` önceden yazılı bildirimle yenilemeyi durdurma hakkı | Daha uzun bildirim veya tek taraflı bağlayıcılık Sarı işaretlenir. |
-| Yetki ve Uygulanacak Hukuk | Türk hukuku ve müvekkil merkezinin bulunduğu yer mahkemeleri/icra daireleri | Tacir veya kamu tüzel kişisi şartı (`HMK m. 17`) kontrol edilir. |
-| KVKK m. 9 Yurt Dışı Aktarım | Standart sözleşme ve 5 iş günü Kurum bildirimi taahhüdü olmadan açık yetki verilmemesi | Eksik taahhüt doğrudan Kırmızı işaretlenir. |
+| Yetki ve Uygulanacak Hukuk | Türk hukuku ve müvekkil merkezinin bulunduğu yer mahkemeleri ile icra daireleri | Tarafların tacir veya kamu tüzel kişisi olması şartı (`HMK m. 17`) kontrol edilir. |
+| Yurt Dışına Veri Aktarımı | Standart sözleşme ve Kuruma bildirim taahhüdü olmadan açık yetki verilmemesi | Standart sözleşme imzadan itibaren 5 iş günü içinde bildirilir (`KVKK m. 9/5`); eksik taahhüt Kırmızı işaretlenir. |
