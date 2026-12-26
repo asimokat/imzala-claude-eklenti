@@ -5,7 +5,7 @@ description: "Hukuk bürosunun veya şirket hukuk müşavirliğinin çalışma t
 
 # imzala Büro ve Şirket Hukuk Profili (`/imzala:buro-profili`)
 
-Bu skill, eklentideki diğer 7 uzmanlık becerisinin avukatın temsil tarafına ve sözleşme kırmızı çizgilerine göre çalışmasını sağlar.
+Bu skill, eklentideki diğer 14 uzmanlık becerisinin avukatın temsil tarafına ve sözleşme kırmızı çizgilerine göre çalışmasını sağlar.
 
 ## Zorunlu İlk Adım: Bağlayıcı ve Görsel Hesap Kartı Kontrolü
 
@@ -36,7 +36,7 @@ Her yanıtı eksiksiz olarak aşağıdaki şablonla sun (üst başlık ve alt m�
 | Ayar Başlığı | Kaydedilen Tercih | Uygulandığı imzala Becerileri |
 |---|---|---|
 | Çalışma Yapısı & Taraf | [...] | Tüm beceriler |
-| Sözleşme Kırmızı Çizgileri | [...] | `/imzala:sozlesme-inceleme`, `/imzala:kvkk-uyum` |
+| Sözleşme Kırmızı Çizgileri | [Ölçülebilir net rakam/kural: sorumluluk tavanı, dolaylı zarar istisnası, cezai şart üst oranı ve karşılıklılığı, fesih ihbar süresi, yetkili mahkeme/tahkim, KVKK m. 9 yurt dışı aktarım kuralı] | `/imzala:sozlesme-inceleme`, `/imzala:kvkk-uyum` |
 | Dilekçe & UDF Biçimi | [...] | `/imzala:dilekce-yazimi`, `/imzala:arabuluculuk-iscilik` |
 
 **Sonraki Adım:** Yanlış veya eksik bir kırmızı çizgi varsa söyleyin; hazırsanız örnek bir sözleşme, dilekçe veya hukuki soru gönderebilirsiniz.
