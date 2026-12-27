@@ -11,7 +11,7 @@ Bu skill, müdafi ve katılan vekilleri için soruşturma ve kovuşturma aşamal
 
 1. **Suç Unsurları ve CMK Usul Denetimi (`mevzuat_getir`, `ictihat_ara`, `karar_getir`):**
    - İsnat edilen 5237 sayılı TCK maddesini (temel şekil, nitelikli haller, teşebbüs `m. 35`, iştirak `m. 37-40`, içtima `m. 43-44`, haksız tahrik `m. 29`, takdiri indirim `m. 62`) ve 5271 sayılı CMK usul hükümlerini (tutuklama şartları `m. 100`, adli kontrol `m. 109`, hukuka aykırı delil `m. 206, 217`, uzlaştırma `m. 253`, seri/basit yargılama `m. 250-251`, HAGB `m. 231`) mutlaka `mevzuat_getir` ile oku.
-   - İlgili Yargıtay Ceza Dairesi ve `Ceza Genel Kurulu` kararlarını (`dal="ceza"`) `ictihat_ara` + `ictihat_semantik` ile bul, `karar_getir` ile oku ve `kunye_dogrula` + `alinti_dogrula` ile doğrula; adil yargılanma/tutukluluk ihlalleri için `aym_ara` ve `aihm_ara` çalıştır.
+   - İlgili Yargıtay Ceza Dairesi ve `Ceza Genel Kurulu` kararlarını (`dal` alanına `ceza`) `ictihat_ara` + `ictihat_semantik` ile bul, `karar_getir` ile oku ve `kunye_dogrula` + `alinti_dogrula` ile doğrula; adil yargılanma/tutukluluk ihlalleri için `aym_ara` ve `aihm_ara` çalıştır.
 2. **Deterministik CMK Süre, TCK Zamanaşımı ve 5275 İnfaz Motoru (Görsel `imzala` Kartı Açar):**
    - Tutuklamaya/adli kontrole itiraz (**2 hafta**, `CMK m. 268/1`), istinaf (**2 hafta**) ve temyiz (**2 hafta**) kesin sürelerini `sure_hesapla` ile hesapla (5271 s. CMK süre değişikliklerini ve tebliğ/tefhim farkını yürürlükteki maddeden doğrula).
    - Bu çağrılarda `belge_turu` yaz: `cmk_itiraz`, `cmk_istinaf` ya da `cmk_temyiz`; boş bırakılırsa araç altı usule göre hesaplar, en erken günü verir ve öbür usullerin günlerini ayrıca yazar.

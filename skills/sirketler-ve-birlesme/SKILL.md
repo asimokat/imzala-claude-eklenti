@@ -15,7 +15,7 @@ Bu skill, şirket hukuk müşavirleri ve ticaret hukuku avukatları için **6102
    - Ortaklar cari hesabı / kasa adat faizi veya kurumlar vergisi/KKEG boyutu varsa `hukuk_hesapla` (`adat`, `kurumlar_vergisi`) ve TCMB reeskont/avans oranları için `veri_getir` aletini çağır.
 2. **Zorunlu Görsel `imzala` Kartı Kapısı:**
    - Genel kurul iptal veya tescil/itiraz süresi varsa `sure_hesapla`, adat/faiz/harç hesabı varsa `hukuk_hesapla`, Yargıtay 11. HD emsali varsa `kunye_dogrula`, hiçbiri yoksa incelenen ana TTK maddesinin (`"ttk 376"`, `"ttk 421"`, `"ttk 553"`) `madde_haritasi` (veya `abonelik_karti`) aletini çağır ki sohbette görsel **imzala** kartı açılsın.
-   - Genel kurul kararının iptali gibi TTK sürelerinde `sure_hesapla` çağrısına `usuli_rejim="idari"` yaz; `hmk` yazılırsa adli tatile rastlayan son gün geç çıkar.
+   - Genel kurul kararının iptali gibi TTK sürelerinde `sure_hesapla` çağrısına `usuli_rejim` alanına `idari` yaz; `hmk` yazılırsa adli tatile rastlayan son gün geç çıkar.
 3. **M&A Veri Odası (Due Diligence) Kaynaklı Tablo Kuralı (veri odası incelemesi istendiğinde):**
    - Birden çok sözleşme veya şirket belgesi incelenirken her belge için tek satırlık kaynaklı tablo (*Belge Adı · Taraf · Kontrol Değişikliği / Devir Kısıtı · Cezai Şart / Risk · Önerilen Kapanış Şartı*) üret; 50 sayfayı aşan dosyalarda **Okunan Kapsam:** satırında incelenen ve kalan belgeleri açıkça belirt.
 

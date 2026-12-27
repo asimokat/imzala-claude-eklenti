@@ -17,7 +17,7 @@ Bu skill, incelenen her türlü sözleşmeyi Türk hukukunun emredici kuralları
    - Tartışmalı klozlara dair Yargıtay kararlarını `ictihat_ara` + `ictihat_semantik` ve `karar_getir` ile oku.
 3. **Zorunlu Görsel `imzala` Kartı Kapısı:**
    - Sözleşmede emsal Yargıtay kararına dayanıyorsan `kunye_dogrula`, ihbar/yenileme son günü varsa `sure_hesapla`, kira artış oranı varsa `hukuk_hesapla` (`kira_artis`), hiçbiri yoksa sözleşmenin en kritik uyuşmazlık maddesi için (ör. `"tbk 182"`, `"ttk 22"`, `"tbk 344"`) `madde_haritasi` aletini mutlaka çağır ki sohbette görsel **imzala arşiv kartı** da açılsın.
-   - Sözleşmedeki ihbar ve yenileme süresinde `sure_hesapla` çağrısına `usuli_rejim="idari"` yaz; `hmk` yazılırsa adli tatile rastlayan son gün geç çıkar.
+   - Sözleşmedeki ihbar ve yenileme süresinde `sure_hesapla` çağrısına `usuli_rejim` alanına `idari` yaz; `hmk` yazılırsa adli tatile rastlayan son gün geç çıkar.
 4. **Yapısal Kırılma Kontrolü ("Bu Sözleşmede Neler Kırılır?") ve Güvenilmez Belge Kalkanı:** Emredici hüküm denetimine ek olarak sözleşme kurgusunu dört boyutta sına:
    - **Çıkmaz sokak hükümler ve eksik usul rotaları:** Fesih, temerrüt veya cezai şart hakkı tanınmış ancak ihbar şekli (tacirler arasında `TTK m. 18/3`: noter, taahhütlü mektup, telgraf ya da güvenli e-imzalı KEP) veya muacceliyet süresi bağlanmamış maddeleri yakala.
    - **Çelişen uyuşmazlık ve yetki maddeleri:** Zorunlu veya ihtiyari arabuluculuk şartı, tahkim klozu ve mahkeme/icra yetki maddelerinin birbirini kilitleyip kilitlemediğini kontrol et.

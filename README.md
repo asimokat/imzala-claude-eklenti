@@ -50,10 +50,11 @@ This plugin connects Claude to the imzala.net Turkish case-law and legislation a
 
 ## Güvenlik bildirimi
 
-Bu eklentide ya da bağlandığı sunucuda bir güvenlik veya gizlilik açığı bulursanız herkese açık kayıt açmadan imza@imzala.net adresine yazın. Eklenti yerel sunucu, betik ve kanca içermez.
+Bu eklentide ya da bağlandığı sunucuda bir güvenlik veya gizlilik açığı bulursanız herkese açık kayıt açmadan gizlilik bildirimindeki iletişim kanalı üzerinden bildirin. Eklenti yerel sunucu ve çalıştırılabilir program içermez.
 
 ## Sürüm notları
 
+- **0.5.2:** Değerlendirme ve iş akışı dosyaları çalışma deposuna ayrılarak eklenti paketi sadeleştirildi.
 - **0.5.1:** Otomatik dizin denetimi uyumu için paket içi simge dosyası ve kurulum kod blokları kaldırıldı.
 - **0.5.0:** `baslarken` ve `turk-hukuku-once-imzala` becerileri eklendi. Dilekçeye üç katmanlı ön kontrol ve usul unsurları, sözleşme incelemesine müzakere kararı ayrımı ve ölçülebilir varsayılan eşikler geldi. UDF tarifi onarıldı. Tüketici hakem heyeti sınırı ile KVKK para cezaları için doğru kaynağa yönlendirme yapıldı. Ceza muhakemesinde itiraz süresi, işe iade ve sınai mülkiyet itiraz maddeleri düzeltildi.
 - **0.4.0:** Çekişmeli dilekçe ön kontrolü, sözleşmede yapısal kırılma kontrolü, kısa anlaşma notundan tutanağa geçiş ve dış belgelere karşı güvenlik kuralı eklendi.

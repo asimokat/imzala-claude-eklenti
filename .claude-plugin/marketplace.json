@@ -9,22 +9,6 @@
       "name": "imzala",
       "source": "./",
       "description": "GÜNLÜK GÜNCELLENİR, HEP TAZE. imzala Türk İçtihat ve Mevzuat Arşivi bağlayıcısı (27 alet) ve 17 Türk hukuku becerisi."
-    },
-    {
-      "name": "imzala-musavir",
-      "source": {
-        "source": "github",
-        "repo": "asimokat/imzala-musavir-claude"
-      },
-      "description": "SMMM, YMM ve muhasebe büroları için imzala Mali Müşavir ve Vergi eklentisi."
-    },
-    {
-      "name": "imzala-markapatent",
-      "source": {
-        "source": "github",
-        "repo": "asimokat/imzala-markapatent-eklenti"
-      },
-      "description": "Marka ve patent vekilleri için imzala TÜRKPATENT bülten ve içtihat eklentisi."
     }
   ]
 }

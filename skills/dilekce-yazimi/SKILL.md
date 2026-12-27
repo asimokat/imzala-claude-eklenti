@@ -7,7 +7,7 @@ description: "Dava dilekçesi, cevap ve beyan layihası, istinaf ve temyiz dilek
 
 Dilekçe, layiha, istinaf/temyiz başvurusu, mütalaa veya ihtarname: hangi hukuki metin olursa olsun aşağıdaki kurallar ve iki bölmeli görünürlük/hijyen mimarisi geçerlidir.
 
-Yazıma başlamadan önce `hukuk_rehberi` aletini (`konu="dilekce"`) o konuşmada bir kez çağır. Sunucudaki güncel yazım kuralı ya da UDF tarifi bu becerideki metinle çelişirse sunucudaki esas alınır; bu becerideki uzun tire ve ön kontrol kuralları her durumda uygulanır.
+Yazıma başlamadan önce `hukuk_rehberi` aletini (`konu` alanına `dilekce`) o konuşmada bir kez çağır. Sunucudaki güncel yazım kuralı ya da UDF tarifi bu becerideki metinle çelişirse sunucudaki esas alınır; bu becerideki uzun tire ve ön kontrol kuralları her durumda uygulanır.
 
 ## Künye anlatımı bölmez
 
@@ -104,18 +104,18 @@ Bulguları 1. Bölmede "karşı taraf gözüyle açıklar" başlığıyla raporl
 
 UDF, içinde tek bir girdi bulunan ZIP dosyasıdır (sıkıştırma deflate). Girdinin adı `content` sözcüğü ile `xml` uzantısından oluşur, ikisi arasında nokta vardır; ZIP içinde klasör yoktur. Girdinin iskeleti:
 
-- Kök yapı: İlk satırda XML bildirimi (`version="1.0" encoding="UTF-8"`) bulunur, ardından `template` kök etiketi (`format_id="1.8"`) açılır ve sırasıyla dört ana alt etiketi barındırır (dosya UTF-8 olarak, imzasız yani BOM olmadan yazılır):
+- Kök yapı: İlk satırda XML bildirimi (`version="1.0" encoding="UTF-8"`) bulunur, ardından `template` kök etiketi (`format_id` alanına `1.8`) açılır ve sırasıyla dört ana alt etiketi barındırır (dosya UTF-8 olarak, imzasız yani BOM olmadan yazılır):
   - `content`: Tüm düz metni tek bir `CDATA` bloğu içinde tutar. CDATA açılışı ile metnin ilk harfi ve metnin son satır sonu ile CDATA kapanışı arasına boşluk ya da satır sonu konmaz.
   - `properties`: İçinde `pageFormat` etiketi (`mediaSizeName="1"`, `leftMargin="70.0"`, `rightMargin="50.0"`, `topMargin="60.0"`, `bottomMargin="50.0"`, `paperOrientation="1"`, `headerFOffset="20.0"`, `footerFOffset="20.0"`) yer alır.
-  - `elements` (`resolver="hvl-default"`): Her paragraf için bir `paragraph` etiketi (`Alignment="3"`, `LineSpacing="0.0"`, `SpaceAbove="2.0"`, `SpaceBelow="4.0"`, `RightIndent="0.0"`, `LeftIndent="0.0"`) ve içinde biçim parçası başına bir `content` etiketi (`family="Times New Roman"`, `size="12"`, `startOffset="0"`, `length="..."`) yer alır.
+  - `elements` (`resolver` alanına `hvl-default`): Her paragraf için bir `paragraph` etiketi (`Alignment="3"`, `LineSpacing="0.0"`, `SpaceAbove="2.0"`, `SpaceBelow="4.0"`, `RightIndent="0.0"`, `LeftIndent="0.0"`) ve içinde biçim parçası başına bir `content` etiketi (`family` alanına `Times New Roman`, `size` alanına `12`, `startOffset="0"`, `length` alanına `...`) yer alır.
   - `styles`: İki sabit `style` etiketi içerir (`name="default" family="Dialog" size="12" description="Geçerli"` ve `name="hvl-default" family="Times New Roman" size="12" description="Gövde"`).
 
 Kurallar:
 - Bütün metin tek CDATA içinde durur. Her paragraf, Markdown işaretleri çıkarılmış hâliyle ve sonuna bir satır sonu (`\n`) eklenerek metne yazılır. Yalnız üç kısa çizgiden oluşan ayraç satırı atlanır. Metinde `]]>` geçerse `] ]>` yapılır; `【` ve `】` karakterleri `[` ve `]` olur; XML'de yasak denetim karakterleri silinir. Paragraf içinde art arda gelen satırlar ve boşluklar tek boşluğa iner. Bu temizliklerin hepsi konumlar hesaplanmadan önce yapılır.
-- `<elements>` içinde her paragraf bir `<paragraph>`, paragrafın her biçim parçası bir `<content>` öğesidir. `startOffset` ve `length`, CDATA metnindeki karakter indeksleridir (bayt değil, ilk karakter 0). Metne emoji ve benzeri simge konmaz; bunlar UYAP tarafında iki karakter sayıldığı için sonraki bütün konumları kaydırır. Paragrafın sondaki satır sonu karakteri son `<content>` öğesinin `length` değerine dahildir; boş paragrafta `length="1"` olan tek `<content>` bulunur.
-- Hizalama: gövde, alıntı ve madde `Alignment="3"` (iki yana yaslı); `#` ve `##` başlık `Alignment="1"` (ortalı); `###` ve `####` başlık `Alignment="0"` (sol). Başlıklar `bold="true"` yazılır, başlık içindeki `*` işaretleri atılır.
+- `<elements>` içinde her paragraf bir `<paragraph>`, paragrafın her biçim parçası bir `<content>` öğesidir. `startOffset` ve `length`, CDATA metnindeki karakter indeksleridir (bayt değil, ilk karakter 0). Metne emoji ve benzeri simge konmaz; bunlar UYAP tarafında iki karakter sayıldığı için sonraki bütün konumları kaydırır. Paragrafın sondaki satır sonu karakteri son `<content>` öğesinin `length` değerine dahildir; boş paragrafta `length` alanına `1` olan tek `<content>` bulunur.
+- Hizalama: gövde, alıntı ve madde `Alignment="3"` (iki yana yaslı); `#` ve `##` başlık `Alignment="1"` (ortalı); `###` ve `####` başlık `Alignment="0"` (sol). Başlıklar `bold` alanına `true` yazılır, başlık içindeki `*` işaretleri atılır.
 - Girinti: alıntı bloğu `LeftIndent="14.0"`; madde `LeftIndent="10.0"` ve metnin başına `– ` (kısa çizgi ve boşluk) konur. Diğer paragraflarda `LeftIndent="0.0"`.
-- `**kalın**` parçası `bold="true"`, `*italik*` parçası `italic="true"` olan ayrı bir `<content>` öğesi olur; işaretler metne yazılmaz, offsetler işaretsiz metne göre hesaplanır.
+- `**kalın**` parçası `bold` alanına `true`, `*italik*` parçası `italic` alanına `true` olan ayrı bir `<content>` öğesi olur; işaretler metne yazılmaz, offsetler işaretsiz metne göre hesaplanır.
 - Her `<content>` öğesinde `family="Times New Roman" size="12"` bulunur; `pageFormat` ve `<styles>` yukarıdaki gibi sabittir.
 - Doğrulama: üretilen ZIP yeniden açılır. İçinde yalnız yukarıda adı verilen girdi bulunmalı ve XML olarak ayrışmalı; ilk `startOffset` 0 olmalı; `<elements>` içindeki öğeler baştan sona birbirini boşluksuz izlemeli (`startOffset + length == sonraki startOffset`); uzunlukların toplamı CDATA metninin uzunluğuna eşit olmalı; her paragrafın son karakteri satır sonu olmalı.
 
