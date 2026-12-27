@@ -15,7 +15,7 @@ Bu skill, müdafi ve katılan vekilleri için soruşturma ve kovuşturma aşamal
 2. **Deterministik CMK Süre, TCK Zamanaşımı ve 5275 İnfaz Motoru (Görsel `imzala` Kartı Açar):**
    - Tutuklamaya/adli kontrole itiraz (**2 hafta**, `CMK m. 268/1`), istinaf (**2 hafta**) ve temyiz (**2 hafta**) kesin sürelerini `sure_hesapla` ile hesapla (5271 s. CMK süre değişikliklerini ve tebliğ/tefhim farkını yürürlükteki maddeden doğrula).
    - Bu çağrılarda `belge_turu` yaz: `cmk_itiraz`, `cmk_istinaf` ya da `cmk_temyiz`; boş bırakılırsa araç altı usule göre hesaplar, en erken günü verir ve öbür usullerin günlerini ayrıca yazar.
-   - Tutuklu dosyada süreyi bir de `adli_tatil_istisna=true` ile hesapla ve **erken olan günü** esas al: Ceza Genel Kurulu tutuklu işte de sürenin adli tatilde işlemediğini kabul etmiştir (10.06.2021, 2019/292 E., 2021/275 K.), ancak aksi yönde daire kararları vardır. İki tarihi ve bu farkı kullanıcıya yaz.
+   - Tutuklu dosyada süreyi bir de `adli_tatil_istisna=true` ile hesapla ve **erken olan günü** esas al: Ceza Genel Kurulu tutuklu işte de sürenin adli tatilde işlemediğini kabul etmiştir (10/06/2021, 2019/292 E., 2021/275 K.), ancak aksi yönde daire kararları vardır. İki tarihi ve bu farkı kullanıcıya yaz.
    - Olağan ve uzamış dava/ceza zamanaşımını `hukuk_hesapla` (`zamanasimi`) ile hesapla.
    - Koşullu salıverilme oranı (`1/2`, `2/3`, `3/4`, mükerrirlere özgü infaz `m. 108`), denetimli serbestlik süresi, tutukluluk mahsubu, birden fazla cezanın içtimaı ve suç tarihine göre lehe infaz rejimi karşılaştırmasını **asla hafızadan yapma**; doğrudan `hukuk_hesapla` (`infaz`, `infaz_ictima`, `infaz_lehe`) aletini çağır.
 
@@ -33,7 +33,7 @@ Bu skill, müdafi ve katılan vekilleri için soruşturma ve kovuşturma aşamal
 
 ### 2. Suç Unsurları ve Doğrulanmış CGK / Ceza Dairesi / AYM Emsalleri
 - **[5237 s. TCK / 5271 s. CMK m. ...]** `[imzala Mevzuat Arşivi]`: [...]
-- **[Yargıtay ... CD / CGK / AYM, GG/AA/YYYY, E./K.]** — **[imzala Türk İçtihat Arşivi · Doğrulandı]**: [İlke + birebir alıntı + doğrulama ve resmî kaynak bağlantıları]
+- **[Yargıtay ... CD / CGK / AYM, GG/AA/YYYY, E./K.]**: **[imzala Türk İçtihat Arşivi · Doğrulandı]**: [İlke + birebir alıntı + doğrulama ve resmî kaynak bağlantıları]
 
 ### 3. Savunma / Tutukluluğa İtiraz / Kanun Yolu Dilekçesi *(UYAP UDF İçin Temiz Metin)*
 *(Not: Aşağıdaki resmî dilekçe metni hiçbir internet adresi, belge kimliği ve `imzala` adı içermez.)*

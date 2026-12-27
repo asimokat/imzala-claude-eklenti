@@ -30,7 +30,7 @@ Bu skill, arabulucular ve taraf vekilleri için dava şartı denetimini, determi
 Her rakamın yanına `[imzala Hesap Motoru]` / `[imzala Süre Motoru]` etiketini işle; tarafların imzalayacağı resmî tutanak kutusunu ise tamamen markasız ve internet adressiz sun:
 
 > **imzala Türk İçtihat ve Mevzuat Arşivi** · Arabuluculuk Süre, Alacak ve Tutanak Çalışması *(Avukat incelemesi için taslaktır)*
-> **Dava Şartı Dayanağı:** [Kanun ve Madde — imzala Mevzuat] · **Çalışan imzala Modları:** [`sure_hesapla` · `hukuk_hesapla` · `veri_getir`]
+> **Dava Şartı Dayanağı:** [Kanun ve Madde: imzala Mevzuat] · **Çalışan imzala Modları:** [`sure_hesapla` · `hukuk_hesapla` · `veri_getir`]
 
 ### 1. Süre ve Alacak / Tarife Hesap Tablosu
 

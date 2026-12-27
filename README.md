@@ -27,21 +27,6 @@ Bu eklenti imzala.net Türk İçtihat ve Mevzuat Arşivini Claude'a bağlar ve a
 | `sure-ve-hesaplama` | `sure-ve-hesaplama` | UETS ve adli tatil dahil usul/icra süreleri ile 19 modlu deterministik hukuk/vergi/infaz hesaplarını tek komutta çalıştırır. |
 | `dilekce-yazimi` | `dilekce-yazimi` | İki katmanlı Türk dilekçe biçimini (sohbette doğrulanmış kaynak özeti, resmî metinde sıfır internet adresi/marka hijyeni) ve UYAP UDF dosya biçimi tarifini içerir; teslimden önce atıf, süre ve karşı taraf gözüyle üç katmanlı ön kontrol yapar. |
 
-## Kurulum
-
-Claude Code 2.1.275 ve sonrasında tek satır yeter:
-
-```text
-/plugin install imzala --marketplace asimokat/imzala-claude-eklenti
-```
-
-Daha eski sürümde önce depo eklenir, sonra eklenti kurulur:
-
-```text
-/plugin marketplace add asimokat/imzala-claude-eklenti
-/plugin install imzala@imzala
-```
-
 ## Kullanım
 
 Eklentiyi Claude'un eklenti dizininden (veya Claude Cowork / Claude Code üzerinden) ekleyin. Bağlayıcı ilk kullanımda imzala.net hesabıyla giriş ister; her kullanıcı kendi hesabıyla bağlanır. İlk kullanımda `baslarken` komutu bağlantıyı sınar ve ilk işi seçtirir; `buro-profili` komutuyla büronuzun çalışma tarafını ve sözleşme kırmızı çizgilerini tanımlayabilirsiniz. Eklentinin tüm çıktıları avukat incelemesi için hazırlanmış taslak niteliğindedir.
@@ -49,7 +34,7 @@ Eklentiyi Claude'un eklenti dizininden (veya Claude Cowork / Claude Code üzerin
 ## Ne gönderir, ne saklar
 
 - Eklenti yalnız imzala.net MCP sunucusuna bağlanır. Yerel sunucu içermez.
-- Eklenti program içermez; yalnız Markdown, JSON ve simge dosyasından oluşur (depodaki otomatik denetim tanımı eklentinin parçası değildir, bilgisayarınızda çalışmaz). UDF dönüştürme için skill'de yalnız biçim tarifi vardır.
+- Eklenti program içermez; yalnız Markdown ve JSON dosyalarından oluşur (depodaki otomatik denetim tanımı eklentinin parçası değildir, bilgisayarınızda çalışmaz). UDF dönüştürme için skill'de yalnız biçim tarifi vardır.
 - Aletler arşive veri yazmaz. Derin araştırma aleti dışındaki 26 alet salt okunurdur; derin araştırma aleti bir rapor işi başlatır ve aylık kotadan düşer.
 - Arama ve hesaplama aletlerinin sorgu metni sunucuda kaydedilmez. Günlükte yalnız hesap kimliği, alet adı, istemci yazılımının adı, süre, cevap boyutu, hata durumu ve kota sayaçları tutulur (90 gün).
 - Tek istisna derin araştırmadır: sorunun ilk 300 karakteri iş kaydına yazılır ve araştırma Google Gemini ile yürütülür.
@@ -61,7 +46,7 @@ Hizmet ücretlidir. Her yeni hesap 14 günlük denemeyle başlar.
 
 ## English
 
-This plugin connects Claude to the imzala.net Turkish case-law and legislation archive, updated daily: 11.7 million court and regulatory-board decisions, article-level legislation, a bidirectional decision citation graph, deterministic procedural-deadline and legal-fee/interest calculators, doctrine citations, the Official Gazette full text, TÜRKPATENT bulletins, WIPO MGS Turkish goods/services terms, a statute-article map, and central-bank, statistics, and tax data. Built on the imzala.net remote MCP server (27 tools, 26 of them read-only, plus interactive MCP Apps verification and calculation cards), it ships 17 Turkish legal skills: getting started (`baslarken`), an archive-first rule for every Turkish-law question (`turk-hukuku-once-imzala`), practice profile interview (`buro-profili`), case-law & statute research (`ictihat-arastirma`), citation & dissenting-opinion verification (`atif-denetimi`), Green/Yellow/Red contract triage & redlining (`sozlesme-inceleme`), corporate & M&A diligence (`sirketler-ve-birlesme`), KVKK data protection & AI compliance (`kvkk-uyum`), mandatory mediation & labor law (`arabuluculuk-iscilik`), enforcement & bankruptcy (`icra-ve-iflas`), criminal defense & sentence execution (`ceza-ve-infaz`), family, matrimonial property & inheritance (`aile-ve-miras`), administrative, tax & Constitutional Court litigation (`idare-ve-vergi-davasi`), consumer, insurance/actuarial & lease disputes (`tuketici-ve-sigorta`), IP, TÜRKPATENT bulletins & IP Court litigation (`marka-patent-fshhm`), deterministic deadlines & 19-mode calculations (`sure-ve-hesaplama`), and Turkish petition drafting with a pre-filing check and the UYAP UDF format specification (`dilekce-yazimi`). Every output is a draft for attorney review. The plugin ships no executable programs, only Markdown, JSON, and icons. The service is paid and starts with a 14-day trial. The content is in Turkish.
+This plugin connects Claude to the imzala.net Turkish case-law and legislation archive, updated daily: 11.7 million court and regulatory-board decisions, article-level legislation, a bidirectional decision citation graph, deterministic procedural-deadline and legal-fee/interest calculators, doctrine citations, the Official Gazette full text, TÜRKPATENT bulletins, WIPO MGS Turkish goods/services terms, a statute-article map, and central-bank, statistics, and tax data. Built on the imzala.net remote MCP server (27 tools, 26 of them read-only, plus interactive MCP Apps verification and calculation cards), it ships 17 Turkish legal skills: getting started (`baslarken`), an archive-first rule for every Turkish-law question (`turk-hukuku-once-imzala`), practice profile interview (`buro-profili`), case-law & statute research (`ictihat-arastirma`), citation & dissenting-opinion verification (`atif-denetimi`), Green/Yellow/Red contract triage & redlining (`sozlesme-inceleme`), corporate & M&A diligence (`sirketler-ve-birlesme`), KVKK data protection & AI compliance (`kvkk-uyum`), mandatory mediation & labor law (`arabuluculuk-iscilik`), enforcement & bankruptcy (`icra-ve-iflas`), criminal defense & sentence execution (`ceza-ve-infaz`), family, matrimonial property & inheritance (`aile-ve-miras`), administrative, tax & Constitutional Court litigation (`idare-ve-vergi-davasi`), consumer, insurance/actuarial & lease disputes (`tuketici-ve-sigorta`), IP, TÜRKPATENT bulletins & IP Court litigation (`marka-patent-fshhm`), deterministic deadlines & 19-mode calculations (`sure-ve-hesaplama`), and Turkish petition drafting with a pre-filing check and the UYAP UDF format specification (`dilekce-yazimi`). Every output is a draft for attorney review. The plugin ships no executable programs, only Markdown and JSON files. The service is paid and starts with a 14-day trial. The content is in Turkish.
 
 ## Güvenlik bildirimi
 
@@ -69,6 +54,7 @@ Bu eklentide ya da bağlandığı sunucuda bir güvenlik veya gizlilik açığı
 
 ## Sürüm notları
 
+- **0.5.1:** Otomatik dizin denetimi uyumu için paket içi simge dosyası ve kurulum kod blokları kaldırıldı.
 - **0.5.0:** `baslarken` ve `turk-hukuku-once-imzala` becerileri eklendi. Dilekçeye üç katmanlı ön kontrol ve usul unsurları, sözleşme incelemesine müzakere kararı ayrımı ve ölçülebilir varsayılan eşikler geldi. UDF tarifi onarıldı. Tüketici hakem heyeti sınırı ile KVKK para cezaları için doğru kaynağa yönlendirme yapıldı. Ceza muhakemesinde itiraz süresi, işe iade ve sınai mülkiyet itiraz maddeleri düzeltildi.
 - **0.4.0:** Çekişmeli dilekçe ön kontrolü, sözleşmede yapısal kırılma kontrolü, kısa anlaşma notundan tutanağa geçiş ve dış belgelere karşı güvenlik kuralı eklendi.
 - **0.3.3:** Beceriler kod bloğu ve ayar yolu içermeyen sade Markdown biçimine getirildi.

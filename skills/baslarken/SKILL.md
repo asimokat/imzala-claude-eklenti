@@ -41,7 +41,7 @@ Müvekkil verisi içeren bir metin yapıştırılacaksa denetim için gerekmeyen
 ## Örnek sorular
 
 - "Bu dilekçedeki bütün Yargıtay kararlarını denetle; karşı oydan alınmış alıntı varsa göster."
-- "15.07.2026'da elektronik tebligat hesabıma bırakılan asliye hukuk kararı için istinafın son günü ne zaman?"
+- "15/07/2026'da elektronik tebligat hesabıma bırakılan asliye hukuk kararı için istinafın son günü ne zaman?"
 - "Bu hizmet sözleşmesini hizmet alan tarafı için incele, kırmızı maddelere revize metin yaz."
 - "Dilekçemi mahkemeye vermeden önce karşı taraf gözüyle kontrol et."
 

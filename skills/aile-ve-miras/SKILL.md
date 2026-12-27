@@ -11,7 +11,7 @@ Bu skill, aile ve miras hukuku davalarında hem Yargıtay 2. Hukuk Dairesi / 7. 
 
 1. **TMK Maddeleri ve Güncel İçtihat (`mevzuat_getir`, `ictihat_ara`, `karar_getir`, `kunye_dogrula`):**
    - Dayanılan 4721 sayılı TMK maddelerini (boşanma sebepleri `m. 161-166`, anlaşmalı boşanma `m. 166/3`, tazminat ve yoksulluk/iştirak nafakası `m. 174-182`, edinilmiş mallar ve kişisel mallar `m. 218-241`, yasal mirasçılar ve saklı paylar `m. 495-506`, tenkis `m. 560-571`) `mevzuat_getir` ile oku.
-   - Kusur kıstası, ziynet eşyasının kimde kaldığına dair güncel Yargıtay 2. HD / HGK ispat yükü ilkesi ve muris muvazaası (01.04.1974 tarihli `1/2` sayılı İBK) kararlarını `karar_getir` ile okuyup `kunye_dogrula` ile teyit et.
+   - Kusur kıstası, ziynet eşyasının kimde kaldığına dair güncel Yargıtay 2. HD / HGK ispat yükü ilkesi ve muris muvazaası (01/04/1974 tarihli `1/2` sayılı İBK) kararlarını `karar_getir` ile okuyup `kunye_dogrula` ile teyit et.
 2. **Deterministik Mal Rejimi ve Miras Motoru (Görsel `imzala` Kartı Açar):**
    - **Mal Rejimi (`hukuk_hesapla` → `mal_rejimi`):** Kişisel mal / edinilmiş mal denkleştirmesi, değer artış payı alacağı (`DAPA`, TMK m. 227), artık değere katılma alacağı (`1/2`, zina/hayata kast halinde TMK m. 236/2 hakkaniyet indirimi) ve **evlilik öncesi/evlilik içi konut kredisiyle alınan taşınmazlarda Yargıtay 2. HD oranlama formülünü** mutlaka `hukuk_hesapla` ile hesapla.
    - **Miras ve Saklı Pay (`hukuk_hesapla` → `miras`):** Altsoy, sağ kalan eş, ana-baba ve kardeş zümrelerinde yasal miras paylarını ve saklı pay kesirlerini (`TMK m. 506`) tam kesir ve parasal karşılık olarak `hukuk_hesapla` ile hesapla.
