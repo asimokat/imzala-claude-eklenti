@@ -2,7 +2,7 @@
 
 **GÜNLÜK GÜNCELLENİR, HEP TAZE:** yeni kararlar ve Resmî Gazete her gün arşive eklenir.
 
-Bu eklenti imzala.net Türk İçtihat ve Mevzuat Arşivini Claude'a bağlar ve avukatlar, şirket hukuk müşavirleri, marka/patent vekilleri ile arabulucular için Türk hukukunun tüm ana dallarını kapsayan **17 hazır beceri** sunar. Arşivde 11,7 milyon Türk yargı ve düzenleyici kurul kararı, madde madde yürürlükteki mevzuat, kararlar arası çift yönlü atıf ağı, usul/icra süresi ve 19 modlu hukuk/vergi/aktüerya/infaz hesaplayıcıları, doktrin künyeleri, Resmî Gazete tam metni, TÜRKPATENT bültenleri, WIPO MGS mal/hizmet tablosu, kanun maddesi haritası ile TCMB/TÜİK/GİB verisi ve 22 resmî rakam cetveli bulunur.
+Bu eklenti imzala.net Türk İçtihat ve Mevzuat Arşivini Claude'a bağlar ve avukatlar, şirket hukuk müşavirleri, marka/patent vekilleri ile arabulucular için Türk hukukunun tüm ana dallarını kapsayan **17 hazır beceri** sunar. Arşivde 11,7 milyon Türk yargı ve düzenleyici kurul kararı, madde madde yürürlükteki mevzuat, kararlar arası çift yönlü atıf ağı, usul/icra süresi ve 19 modlu hukuk/vergi/aktüerya/infaz hesaplayıcıları, doktrin künyeleri, Resmî Gazete tam metni, TÜRKPATENT bültenleri, WIPO MGS mal/hizmet tablosu, kanun maddesi haritası ile TCMB/TÜİK/GİB verisi ve 25 resmî rakam cetveli bulunur.
 
 ## Eklentide ne var
 
@@ -54,6 +54,7 @@ Bu eklentide ya da bağlandığı sunucuda bir güvenlik veya gizlilik açığı
 
 ## Sürüm notları
 
+- **0.5.4:** Resmî rakam cetveli sayısı 25'e eşitlendi; TÜRKPATENT portföy bülten taramasına ilanen tebligat bülteni kategorisi eklendi.
 - **0.5.3:** Sunucu araç sayısı 28'e eşitlendi; çok katmanlı TÜRKPATENT marka, coğrafi işaret ve tasarım portföy bülten taraması `marka-patent-fshhm` becerisine bağlandı.
 - **0.5.2:** Değerlendirme ve iş akışı dosyaları çalışma deposuna ayrılarak eklenti paketi sadeleştirildi.
 - **0.5.1:** Otomatik dizin denetimi uyumu için paket içi simge dosyası ve kurulum kod blokları kaldırıldı.

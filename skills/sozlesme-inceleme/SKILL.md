@@ -49,7 +49,7 @@ Bu skill, incelenen her türlü sözleşmeyi Türk hukukunun emredici kuralları
 #### Madde [X]: [Başlık] (`🔴 KIRMIZI` / `🟡 SARI`)
 - **Hukuki Değerlendirme (`imzala` Arşiv Doğrulaması):** [mevzuat_getir ile okunan kanun hükmü; varsa **imzala Türk İçtihat Arşivi'nden derlenen karar** etiketiyle doğrulanan Yargıtay künyesi ve bağlantıları]
 - **Sözleşmeye Uygulanacak Temiz Revize Madde *(Word Değişiklik Takibi Uyumlu, Markasız)*:**
-  > **Madde [X] – [Başlık]:** [Doğrudan sözleşmeye kopyalanabilir, internet adresi ve arşiv adı içermeyen revize hukuki metin]
+  > **Madde [X] ([Başlık]):** [Doğrudan sözleşmeye kopyalanabilir, internet adresi ve arşiv adı içermeyen revize hukuki metin]
 
 ---
 *Kaynak ve Doğrulama: **imzala Türk İçtihat ve Mevzuat Arşivi***

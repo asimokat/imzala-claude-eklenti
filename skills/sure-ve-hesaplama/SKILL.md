@@ -29,7 +29,7 @@ Hiçbir tarihi, faiz oranını, harcı, tarife dilimini, miras kesrini veya infa
    - `kira_artis`, `iscilik`, `arabuluculuk`, `bordro`, `adat`, `kurumlar_vergisi`, `smm`, `tevkifat`.
    - `infaz`, `infaz_ictima`, `infaz_lehe`: 5275 s. CGTİK koşullu salıverilme, denetimli serbestlik, mahsup, içtima ve lehe infaz karşılaştırması.
 3. **Resmî Oran, Kur, Endeks ve Cetveller (`veri_getir`):**
-   - TCMB avans/reeskont faiz tarihçesi ve 43 döviz kuru, TÜİK TÜFE/ÜFE serileri ve 22 resmî rakam cetveli (`cetvel`).
+   - TCMB avans/reeskont faiz tarihçesi ve 43 döviz kuru, TÜİK TÜFE/ÜFE serileri ve 25 resmî rakam cetveli (`cetvel`).
 
 ## Zorunlu Sohbet Çıktı Şablonu (Atlanamaz)
 
